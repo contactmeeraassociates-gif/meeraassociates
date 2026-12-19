@@ -2020,6 +2020,35 @@ table[class*="-table"] tr:hover {
     font-weight: 800;
 }
 
+.milestone-table td.has-mid-badge {
+    position: relative;
+    overflow: visible;
+    padding-right: 54px;
+}
+
+.milestone-table td.ath-after-mid {
+    padding-left: 54px;
+}
+
+.bonus-tag.mid-split-card {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translate(50%, -50%);
+    z-index: 5;
+    background: #fef3c7;
+    border: 1px solid #f59e0b;
+    color: #92400e;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 0.65rem;
+    font-weight: 800;
+    line-height: 1.2;
+    text-align: center;
+    white-space: nowrap;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.12);
+}
+
 .buyback-tag {
     display: inline-block;
     padding: 3px 8px;
@@ -4287,16 +4316,41 @@ body.disclaimer-open {
     text-align: center;
 }
 
-.disclaimer-logo {
+.disclaimer-modal-box .disclaimer-header {
     display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.disclaimer-modal-note-line {
+    display: inline-block;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #0284c7;
+    background: #f0f7ff;
+    border-left: 4px solid #0284c7;
+    border-radius: 6px;
+    padding: 7px 16px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.disclaimer-logo {
+    display: inline-flex;
     align-items: center;
     justify-content: center;
     gap: 12px;
     font-weight: 800;
     font-size: 1.3rem;
     letter-spacing: 0.04em;
-    margin-bottom: 14px;
-    color: var(--text-main);
+    margin: 0 auto;
+    padding: 10px 18px;
+    background: #0c1621;
+    border-radius: 10px;
+    color: #ffffff;
 }
 
 .disclaimer-logo .brand-logo-img {
