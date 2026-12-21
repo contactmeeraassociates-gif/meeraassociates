@@ -1704,6 +1704,39 @@ const resourcesData = {
     ],
     "news": [
         {
+            "id": "ncdex-relaunches-cotton-futures-contract-in-candy-dec-2026",
+            "headline": "NCDEX relaunches cotton futures contract in candy, shifts delivery base to Jalgaon",
+            "image": "assets/resources/news_volumes.jpg",
+            "summary": "NCDEX overhauled and relaunched its 29mm cotton futures contract effective Dec 14, 2026, shifting pricing from per bale to per candy (355.62 kg) and moving the primary delivery hub from Rajkot to Jalgaon, Maharashtra.",
+            "date": "Dec 14, 2026",
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/markets/commodities/news/ncdex-relaunches-cotton-futures-contract-in-candy-shifts-delivery-base-to-jalgaon/articleshow/136757591.cms?from=mdr",
+            "category": "Market Updates",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "religare-care-health-insurance-rights-issue-funding-dec-2026",
+            "headline": "Religare Invests ₹240.03 Crore in Care Health Insurance Rights Issue",
+            "image": "assets/resources/news_mca.jpg",
+            "summary": "Religare Enterprises subscribed to 1.50 crore equity shares at ₹160 per share in Care Health Insurance's ₹300.04 crore rights issue to bolster statutory IRDAI solvency margins and fund business expansion.",
+            "date": "Dec 2026",
+            "source": "HexaWealth",
+            "sourceUrl": "https://hexawealth.in/news/religare-care-health-insurance-rights-issue-funding",
+            "category": "Companies",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "garuda-aerospace-eyes-larger-pie-from-defence-drones-dec-2026",
+            "headline": "Garuda Aerospace eyes larger pie from defence drones",
+            "image": "assets/resources/news_defense.jpg",
+            "summary": "Drone maker Garuda Aerospace is pivoting strongly toward military and defence applications, projecting defence to contribute 60% to 70% of total revenue in FY27 amid surging domestic procurement and nearly 100 defence contracts.",
+            "date": "Dec 2026",
+            "source": "The Hindu",
+            "sourceUrl": "https://www.thehindu.com/business/garuda-aerospace-eyes-larger-pie-from-defence-drones/article71835043.ece/amp/",
+            "category": "Companies",
+            "readTime": "3 min read"
+        },
+        {
             "id": "sebi-regulated-platform-pre-ipo-shares-dec-2026",
             "headline": "Goodbye Grey Market? SEBI Reportedly Plans A Regulated Platform For Pre-IPO Shares",
             "image": "assets/resources/news/sebi-regulated-platform-pre-ipo-shares-dec-2026.jpg",
