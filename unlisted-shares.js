@@ -1,4 +1,4 @@
-/**
+﻿/**
  * MEERA ASSOCIATES - UNLISTED SHARES DIRECTORY
  * Official Directory Sequence (#1 to #99)
  * Source: Official Meera Associates Directory
@@ -113,19 +113,6 @@ document.addEventListener('DOMContentLoaded', () => {
             overview: 'Institutional allocation and private equity facilitation for Rite Water Solutions (India) Limited, operating in the Rural Drinking Water & Electrodialysis sector. All trades subject to confirmation.'
         },
         {
-            id: 'pharmed',
-            seqNo: 10,
-            name: 'Pharmed Limited',
-            shortName: 'Pharmed',
-            isin: 'INE0EEI01017',
-            category: 'Healthcare',
-            industry: 'Pharmaceuticals & Specialty Formulations',
-            logo: 'assets/images/company-logos/pharmed-limited.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of Pharmed Limited Unlisted Shares. Official Scrip #10 in the Official Directory with ISIN INE0EEI01017. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE0EEI01017', 'Official Scrip: #10', 'Sector: Healthcare'],
-            overview: 'Institutional allocation and private equity facilitation for Pharmed Limited, operating in the Pharmaceuticals & Specialty Formulations sector. All trades subject to confirmation.'
-        },
-        {
             id: 'greenzo',
             seqNo: 11,
             name: 'Greenzo Energy India Ltd',
@@ -178,19 +165,6 @@ document.addEventListener('DOMContentLoaded', () => {
             overview: 'Institutional allocation and private equity facilitation for Motilal Oswal Home Finance Ltd, operating in the Housing Finance & Mortgage Loans sector. All trades subject to confirmation.'
         },
         {
-            id: 'apollo-green',
-            seqNo: 15,
-            name: 'Apollo Green Energy Ltd',
-            shortName: 'Apollo Green Energy',
-            isin: 'INE838A01015',
-            category: 'Energy',
-            industry: 'Renewable Energy, Infrastructure & EPC',
-            logo: 'assets/images/company-logos/apollo-green-energy-ltd.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of Apollo Green Energy Ltd Unlisted Shares. Official Scrip #15 in the Official Directory with ISIN INE838A01015. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE838A01015', 'Official Scrip: #15', 'Sector: Energy'],
-            overview: 'Institutional allocation and private equity facilitation for Apollo Green Energy Ltd, operating in the Renewable Energy, Infrastructure & EPC sector. All trades subject to confirmation.'
-        },
-        {
             id: 'hpx',
             seqNo: 16,
             name: 'Hindustan Power Exchange Ltd (HPX)',
@@ -202,19 +176,6 @@ document.addEventListener('DOMContentLoaded', () => {
             about: 'Meera Associates is a trusted broker and dealer of Hindustan Power Exchange Ltd (HPX) Unlisted Shares. Official Scrip #16 in the Official Directory with ISIN INE07WD01012. Trades facilitated via compliant off-market depository transfer.',
             highlights: ['ISIN: INE07WD01012', 'Official Scrip: #16', 'Sector: Energy'],
             overview: 'Institutional allocation and private equity facilitation for Hindustan Power Exchange Ltd (HPX), operating in the Power Trading & Electricity Exchange sector. All trades subject to confirmation.'
-        },
-        {
-            id: 'goa-shipyard',
-            seqNo: 17,
-            name: 'Goa Shipyard Ltd',
-            shortName: 'Goa Shipyard',
-            isin: 'INE178Z01013',
-            category: 'Manufacturing',
-            industry: 'Defense Shipbuilding & Maritime Engineering',
-            logo: 'assets/images/company-logos/goa-shipyard-ltd.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of Goa Shipyard Ltd Unlisted Shares. Official Scrip #17 in the Official Directory with ISIN INE178Z01013. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE178Z01013', 'Official Scrip: #17', 'Sector: Manufacturing'],
-            overview: 'Institutional allocation and private equity facilitation for Goa Shipyard Ltd, operating in the Defense Shipbuilding & Maritime Engineering sector. All trades subject to confirmation.'
         },
         {
             id: 'sterlite-grid-5',
@@ -254,19 +215,6 @@ document.addEventListener('DOMContentLoaded', () => {
             about: 'Meera Associates is a trusted broker and dealer of Hella Infra Market (Infra.Market) Unlisted Shares. Official Scrip #20 in the Official Directory with ISIN INE06E501010. Trades facilitated via compliant off-market depository transfer.',
             highlights: ['ISIN: INE06E501010', 'Official Scrip: #20', 'Sector: Infrastructure'],
             overview: 'Institutional allocation and private equity facilitation for Hella Infra Market (Infra.Market), operating in the B2B Construction Supply & Concrete Materials sector. All trades subject to confirmation.'
-        },
-        {
-            id: 'rapido',
-            seqNo: 21,
-            name: 'Rapido',
-            shortName: 'Rapido',
-            isin: 'INE0Q0K01019',
-            category: 'Technology',
-            industry: 'Mobility, Ride-Hailing & Logistics Platform',
-            logo: 'assets/images/company-logos/rapido.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of Rapido Unlisted Shares. Official Scrip #21 in the Official Directory with ISIN INE0Q0K01019. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE0Q0K01019', 'Official Scrip: #21', 'Sector: Technology'],
-            overview: 'Institutional allocation and private equity facilitation for Rapido, operating in the Mobility, Ride-Hailing & Logistics Platform sector. All trades subject to confirmation.'
         },
         {
             id: 'ppfas',
@@ -425,19 +373,6 @@ document.addEventListener('DOMContentLoaded', () => {
             overview: 'Institutional allocation and private equity facilitation for HDFC Securities Pvt. Ltd., operating in the Equity Broking & Wealth Distribution sector. All trades subject to confirmation.'
         },
         {
-            id: 'shakti-infra',
-            seqNo: 35,
-            name: 'Shakti Infra Pvt. Ltd',
-            shortName: 'Shakti Infra',
-            isin: 'INE1CNX01019',
-            category: 'Infrastructure',
-            industry: 'Engineering, Procurement & Construction',
-            logo: 'assets/images/company-logos/shakti-infra-pvt-ltd.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of Shakti Infra Pvt. Ltd Unlisted Shares. Official Scrip #35 in the Official Directory with ISIN INE1CNX01019. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE1CNX01019', 'Official Scrip: #35', 'Sector: Infrastructure'],
-            overview: 'Institutional allocation and private equity facilitation for Shakti Infra Pvt. Ltd, operating in the Engineering, Procurement & Construction sector. All trades subject to confirmation.'
-        },
-        {
             id: 'ncl-buildtek',
             seqNo: 36,
             name: 'NCL Buildtek Ltd',
@@ -529,19 +464,6 @@ document.addEventListener('DOMContentLoaded', () => {
             overview: 'Institutional allocation and private equity facilitation for Cochin International Airport Ltd (CIAL), operating in the Airport Operations & 100% Solar Power sector. All trades subject to confirmation.'
         },
         {
-            id: 'midland-micro',
-            seqNo: 43,
-            name: 'Midland Microfinance Ltd',
-            shortName: 'Midland Microfinance',
-            isin: 'INE884Q01015',
-            category: 'Financial Services',
-            industry: 'Microfinance Institution',
-            logo: 'assets/images/company-logos/midland-microfinance-ltd.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of Midland Microfinance Ltd Unlisted Shares. Official Scrip #43 in the Official Directory with ISIN INE884Q01015. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE884Q01015', 'Official Scrip: #43', 'Sector: Financial Services'],
-            overview: 'Institutional allocation and private equity facilitation for Midland Microfinance Ltd, operating in the Microfinance Institution sector. All trades subject to confirmation.'
-        },
-        {
             id: 'utkarsh-core',
             seqNo: 44,
             name: 'Utkarsh Core Invest',
@@ -607,71 +529,6 @@ document.addEventListener('DOMContentLoaded', () => {
             overview: 'Institutional allocation and private equity facilitation for Goodluck Green Energy Limited, operating in the Solar Energy & Renewable Infrastructure sector. All trades subject to confirmation.'
         },
         {
-            id: 'milton-cycle',
-            seqNo: 49,
-            name: 'Milton Cycle Industries Limited',
-            shortName: 'Milton Cycle',
-            isin: 'INE03IE01018',
-            category: 'Consumer',
-            industry: 'Bicycles & Mobility Manufacturing',
-            logo: 'assets/images/company-logos/milton-cycle-industries-limited.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of Milton Cycle Industries Limited Unlisted Shares. Official Scrip #49 in the Official Directory with ISIN INE03IE01018. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE03IE01018', 'Official Scrip: #49', 'Sector: Consumer'],
-            overview: 'Institutional allocation and private equity facilitation for Milton Cycle Industries Limited, operating in the Bicycles & Mobility Manufacturing sector. All trades subject to confirmation.'
-        },
-        {
-            id: 'schneider-electric',
-            seqNo: 50,
-            name: 'Schneider Electric President Systems Limited',
-            shortName: 'Schneider Electric',
-            isin: 'INE155D01018',
-            category: 'Technology',
-            industry: 'Electrical Racks, Enclosures & Power Systems',
-            logo: 'assets/images/company-logos/schneider-electric-president-systems-limited.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of Schneider Electric President Systems Limited Unlisted Shares. Official Scrip #50 in the Official Directory with ISIN INE155D01018. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE155D01018', 'Official Scrip: #50', 'Sector: Technology'],
-            overview: 'Institutional allocation and private equity facilitation for Schneider Electric President Systems Limited, operating in the Electrical Racks, Enclosures & Power Systems sector. All trades subject to confirmation.'
-        },
-        {
-            id: 'elofic',
-            seqNo: 51,
-            name: 'Elofic Industries Ltd',
-            shortName: 'Elofic Industries',
-            isin: 'INE02YY01015',
-            category: 'Manufacturing',
-            industry: 'Automotive & Industrial Filter Manufacturing',
-            logo: 'assets/images/company-logos/elofic-industries-ltd.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of Elofic Industries Ltd Unlisted Shares. Official Scrip #51 in the Official Directory with ISIN INE02YY01015. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE02YY01015', 'Official Scrip: #51', 'Sector: Manufacturing'],
-            overview: 'Institutional allocation and private equity facilitation for Elofic Industries Ltd, operating in the Automotive & Industrial Filter Manufacturing sector. All trades subject to confirmation.'
-        },
-        {
-            id: 'hella-lighting',
-            seqNo: 52,
-            name: 'Hella India Lighting Limited',
-            shortName: 'Hella India Lighting',
-            isin: 'INE431D01013',
-            category: 'Manufacturing',
-            industry: 'Automotive Lighting & Electronics',
-            logo: 'assets/images/company-logos/hella-india-lighting-limited.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of Hella India Lighting Limited Unlisted Shares. Official Scrip #52 in the Official Directory with ISIN INE431D01013. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE431D01013', 'Official Scrip: #52', 'Sector: Manufacturing'],
-            overview: 'Institutional allocation and private equity facilitation for Hella India Lighting Limited, operating in the Automotive Lighting & Electronics sector. All trades subject to confirmation.'
-        },
-        {
-            id: 'india-carbon',
-            seqNo: 53,
-            name: 'India Carbon Limited',
-            shortName: 'India Carbon',
-            isin: 'INE743B01015',
-            category: 'Manufacturing',
-            industry: 'Calcined Petroleum Coke & Carbon Products',
-            logo: 'assets/images/company-logos/india-carbon-limited.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of India Carbon Limited Unlisted Shares. Official Scrip #53 in the Official Directory with ISIN INE743B01015. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE743B01015', 'Official Scrip: #53', 'Sector: Manufacturing'],
-            overview: 'Institutional allocation and private equity facilitation for India Carbon Limited, operating in the Calcined Petroleum Coke & Carbon Products sector. All trades subject to confirmation.'
-        },
-        {
             id: 'philips-india',
             seqNo: 54,
             name: 'Philips India Ltd',
@@ -685,19 +542,6 @@ document.addEventListener('DOMContentLoaded', () => {
             overview: 'Institutional allocation and private equity facilitation for Philips India Ltd, operating in the Health Technology & Personal Care sector. All trades subject to confirmation.'
         },
         {
-            id: 'icl-fincorp',
-            seqNo: 55,
-            name: 'ICL Fincorp Limited',
-            shortName: 'ICL Fincorp',
-            isin: 'INE01CY01013',
-            category: 'Financial Services',
-            industry: 'Non-Banking Financial Corporation',
-            logo: 'assets/images/company-logos/icl-fincorp-limited.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of ICL Fincorp Limited Unlisted Shares. Official Scrip #55 in the Official Directory with ISIN INE01CY01013. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE01CY01013', 'Official Scrip: #55', 'Sector: Financial Services'],
-            overview: 'Institutional allocation and private equity facilitation for ICL Fincorp Limited, operating in the Non-Banking Financial Corporation sector. All trades subject to confirmation.'
-        },
-        {
             id: 'martin-harris',
             seqNo: 56,
             name: 'Martin and Harris Laboratories Ltd',
@@ -709,19 +553,6 @@ document.addEventListener('DOMContentLoaded', () => {
             about: 'Meera Associates is a trusted broker and dealer of Martin and Harris Laboratories Ltd Unlisted Shares. Official Scrip #56 in the Official Directory with ISIN INE03VV01015. Trades facilitated via compliant off-market depository transfer.',
             highlights: ['ISIN: INE03VV01015', 'Official Scrip: #56', 'Sector: Healthcare'],
             overview: 'Institutional allocation and private equity facilitation for Martin and Harris Laboratories Ltd, operating in the Pharmaceutical Formulations & Healthcare sector. All trades subject to confirmation.'
-        },
-        {
-            id: 'rrp-electronics',
-            seqNo: 57,
-            name: 'RRP Electronics Limited',
-            shortName: 'RRP Electronics',
-            isin: 'INE0UJK01018',
-            category: 'Technology',
-            industry: 'Semiconductors (OSAT & Fabrication)',
-            logo: 'assets/images/company-logos/rrp-electronics-limited.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of RRP Electronics Limited Unlisted Shares. Official Scrip #57 in the Official Directory with ISIN INE0UJK01018. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE0UJK01018', 'Official Scrip: #57', 'Sector: Technology'],
-            overview: 'Institutional allocation and private equity facilitation for RRP Electronics Limited, operating in the Semiconductors (OSAT & Fabrication) sector. All trades subject to confirmation.'
         },
         {
             id: 'signify',
@@ -750,19 +581,6 @@ document.addEventListener('DOMContentLoaded', () => {
             overview: 'Institutional allocation and private equity facilitation for GH2 Solar Ltd, operating in the Ground-Mounted Solar Farms & Green Energy sector. All trades subject to confirmation.'
         },
         {
-            id: 'san-eng',
-            seqNo: 61,
-            name: 'SAN Engineering & Locomotive Co. Limited',
-            shortName: 'SAN Engineering',
-            isin: 'INE031H01012',
-            category: 'Manufacturing',
-            industry: 'Industrial Locomotives & Power Transmission',
-            logo: 'assets/images/company-logos/san-engineering-and-locomotive-co-limited.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of SAN Engineering & Locomotive Co. Limited Unlisted Shares. Official Scrip #61 in the Official Directory with ISIN INE031H01012. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE031H01012', 'Official Scrip: #61', 'Sector: Manufacturing'],
-            overview: 'Institutional allocation and private equity facilitation for SAN Engineering & Locomotive Co. Limited, operating in the Industrial Locomotives & Power Transmission sector. All trades subject to confirmation.'
-        },
-        {
             id: 'fino-paytech',
             seqNo: 62,
             name: 'Fino Pay Tech Ltd',
@@ -774,19 +592,6 @@ document.addEventListener('DOMContentLoaded', () => {
             about: 'Meera Associates is a trusted broker and dealer of Fino Pay Tech Ltd Unlisted Shares. Official Scrip #62 in the Official Directory with ISIN INE511I01011. Trades facilitated via compliant off-market depository transfer.',
             highlights: ['ISIN: INE511I01011', 'Official Scrip: #62', 'Sector: Financial Services'],
             overview: 'Institutional allocation and private equity facilitation for Fino Pay Tech Ltd, operating in the Biometric Banking Tech & Payment Services sector. All trades subject to confirmation.'
-        },
-        {
-            id: 'ramaraju-mills',
-            seqNo: 63,
-            name: 'Ramaraju Surgical Cotton Mills Limited',
-            shortName: 'Ramaraju Surgical',
-            isin: 'INE328E01027',
-            category: 'Healthcare',
-            industry: 'Surgical Dressings & Textile Manufacturing',
-            logo: 'assets/images/company-logos/ramaraju-surgical-cotton-mills-limited.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of Ramaraju Surgical Cotton Mills Limited Unlisted Shares. Official Scrip #63 in the Official Directory with ISIN INE328E01027. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE328E01027', 'Official Scrip: #63', 'Sector: Healthcare'],
-            overview: 'Institutional allocation and private equity facilitation for Ramaraju Surgical Cotton Mills Limited, operating in the Surgical Dressings & Textile Manufacturing sector. All trades subject to confirmation.'
         },
         {
             id: 'roop-ultrasonix',
@@ -802,32 +607,6 @@ document.addEventListener('DOMContentLoaded', () => {
             overview: 'Institutional allocation and private equity facilitation for Roop Ultrasonix Ltd, operating in the Ultrasonic Welding & Cleaning Equipment sector. All trades subject to confirmation.'
         },
         {
-            id: 'sri-vishnu-shankar',
-            seqNo: 65,
-            name: 'Sri Vishnu Shankar Mill Limited',
-            shortName: 'Sri Vishnu Shankar',
-            isin: 'INE365Z01016',
-            category: 'Manufacturing',
-            industry: 'Textiles & Industrial Yarns',
-            logo: 'assets/images/company-logos/sri-vishnu-shankar-mill-limited.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of Sri Vishnu Shankar Mill Limited Unlisted Shares. Official Scrip #65 in the Official Directory with ISIN INE365Z01016. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE365Z01016', 'Official Scrip: #65', 'Sector: Manufacturing'],
-            overview: 'Institutional allocation and private equity facilitation for Sri Vishnu Shankar Mill Limited, operating in the Textiles & Industrial Yarns sector. All trades subject to confirmation.'
-        },
-        {
-            id: 'mil-industries',
-            seqNo: 66,
-            name: 'MIL Industries Limited',
-            shortName: 'MIL Industries',
-            isin: 'INE651L01019',
-            category: 'Manufacturing',
-            industry: 'Industrial Rubber & Anti-Corrosion Linings',
-            logo: 'assets/images/company-logos/mil-industries-limited.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of MIL Industries Limited Unlisted Shares. Official Scrip #66 in the Official Directory with ISIN INE651L01019. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE651L01019', 'Official Scrip: #66', 'Sector: Manufacturing'],
-            overview: 'Institutional allocation and private equity facilitation for MIL Industries Limited, operating in the Industrial Rubber & Anti-Corrosion Linings sector. All trades subject to confirmation.'
-        },
-        {
             id: 'lava-intl',
             seqNo: 67,
             name: 'Lava International Ltd',
@@ -839,45 +618,6 @@ document.addEventListener('DOMContentLoaded', () => {
             about: 'Meera Associates is a trusted broker and dealer of Lava International Ltd Unlisted Shares. Official Scrip #67 in the Official Directory with ISIN INE745X01022. Trades facilitated via compliant off-market depository transfer.',
             highlights: ['ISIN: INE745X01022', 'Official Scrip: #67', 'Sector: Technology'],
             overview: 'Institutional allocation and private equity facilitation for Lava International Ltd, operating in the Smartphone Hardware & EMS Manufacturing sector. All trades subject to confirmation.'
-        },
-        {
-            id: 'hicks-thermometers',
-            seqNo: 68,
-            name: 'Hicks Thermometers (India) Ltd',
-            shortName: 'Hicks Thermometers',
-            isin: 'INE923S01017',
-            category: 'Healthcare',
-            industry: 'Medical Devices & Healthcare Instruments',
-            logo: 'assets/images/company-logos/hicks-thermometers-india-ltd.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of Hicks Thermometers (India) Ltd Unlisted Shares. Official Scrip #68 in the Official Directory with ISIN INE923S01017. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE923S01017', 'Official Scrip: #68', 'Sector: Healthcare'],
-            overview: 'Institutional allocation and private equity facilitation for Hicks Thermometers (India) Ltd, operating in the Medical Devices & Healthcare Instruments sector. All trades subject to confirmation.'
-        },
-        {
-            id: 'cs-electric',
-            seqNo: 70,
-            name: 'C&S Electric Limited',
-            shortName: 'C&S Electric',
-            isin: 'INE052F01012',
-            category: 'Manufacturing',
-            industry: 'Industrial Power Distribution & Switchgear',
-            logo: 'assets/images/company-logos/c-and-s-electric-limited.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of C&S Electric Limited Unlisted Shares. Official Scrip #70 in the Official Directory with ISIN INE052F01012. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE052F01012', 'Official Scrip: #70', 'Sector: Manufacturing'],
-            overview: 'Institutional allocation and private equity facilitation for C&S Electric Limited, operating in the Industrial Power Distribution & Switchgear sector. All trades subject to confirmation.'
-        },
-        {
-            id: 'empire-spices',
-            seqNo: 71,
-            name: 'Empire Spices & Foods Limited',
-            shortName: 'Empire Spices',
-            isin: 'INE041101010',
-            category: 'Consumer',
-            industry: 'Spices & Packaged Food Manufacturing',
-            logo: 'assets/images/company-logos/empire-spices-and-foods-limited.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of Empire Spices & Foods Limited Unlisted Shares. Official Scrip #71 in the Official Directory with ISIN INE041101010. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE041101010', 'Official Scrip: #71', 'Sector: Consumer'],
-            overview: 'Institutional allocation and private equity facilitation for Empire Spices & Foods Limited, operating in the Spices & Packaged Food Manufacturing sector. All trades subject to confirmation.'
         },
         {
             id: 'inox-leasing',
@@ -906,32 +646,6 @@ document.addEventListener('DOMContentLoaded', () => {
             overview: 'Institutional allocation and private equity facilitation for Kannur International Airport Ltd, operating in the Greenfield International Airport Terminal sector. All trades subject to confirmation.'
         },
         {
-            id: 'mohindra-fasteners',
-            seqNo: 74,
-            name: 'Mohindra Fasteners Limited',
-            shortName: 'Mohindra Fasteners',
-            isin: 'INE705H01011',
-            category: 'Manufacturing',
-            industry: 'Precision Fasteners & Machine Parts',
-            logo: 'assets/images/company-logos/mohindra-fasteners-limited.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of Mohindra Fasteners Limited Unlisted Shares. Official Scrip #74 in the Official Directory with ISIN INE705H01011. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE705H01011', 'Official Scrip: #74', 'Sector: Manufacturing'],
-            overview: 'Institutional allocation and private equity facilitation for Mohindra Fasteners Limited, operating in the Precision Fasteners & Machine Parts sector. All trades subject to confirmation.'
-        },
-        {
-            id: 'digvijay-finlease',
-            seqNo: 75,
-            name: 'Digvijay Finlease Ltd',
-            shortName: 'Digvijay Finlease',
-            isin: 'INE01US01017',
-            category: 'Financial Services',
-            industry: 'Financial Services & NBFC Investments',
-            logo: 'assets/images/company-logos/digvijay-finlease-ltd.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of Digvijay Finlease Ltd Unlisted Shares. Official Scrip #75 in the Official Directory with ISIN INE01US01017. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE01US01017', 'Official Scrip: #75', 'Sector: Financial Services'],
-            overview: 'Institutional allocation and private equity facilitation for Digvijay Finlease Ltd, operating in the Financial Services & NBFC Investments sector. All trades subject to confirmation.'
-        },
-        {
             id: 'zepto',
             seqNo: 76,
             name: 'Zepto Ltd',
@@ -958,19 +672,6 @@ document.addEventListener('DOMContentLoaded', () => {
             overview: 'Institutional allocation and private equity facilitation for Imagine Marketing Limited (boAt), operating in the Earwear, Smartwatches & Lifestyle Audio sector. All trades subject to confirmation.'
         },
         {
-            id: 'matrix-gas',
-            seqNo: 78,
-            name: 'Matrix Gas & Renewables Ltd',
-            shortName: 'Matrix Gas',
-            isin: 'INE0PO201010',
-            category: 'Energy',
-            industry: 'Natural Gas, Green Hydrogen & Renewables',
-            logo: 'assets/images/company-logos/matrix-gas-and-renewables-ltd.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of Matrix Gas & Renewables Ltd Unlisted Shares. Official Scrip #78 in the Official Directory with ISIN INE0PO201010. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE0PO201010', 'Official Scrip: #78', 'Sector: Energy'],
-            overview: 'Institutional allocation and private equity facilitation for Matrix Gas & Renewables Ltd, operating in the Natural Gas, Green Hydrogen & Renewables sector. All trades subject to confirmation.'
-        },
-        {
             id: 'onix-renewable',
             seqNo: 79,
             name: 'Onix Renewable Ltd',
@@ -984,45 +685,6 @@ document.addEventListener('DOMContentLoaded', () => {
             overview: 'Institutional allocation and private equity facilitation for Onix Renewable Ltd, operating in the Wind, Solar IPP & Renewable Generation sector. All trades subject to confirmation.'
         },
         {
-            id: 'big-basket',
-            seqNo: 80,
-            name: 'BigBasket Enterprises Ltd',
-            shortName: 'BigBasket',
-            isin: 'INE058T01010',
-            category: 'Consumer',
-            industry: 'Online Grocery & E-Commerce Retail',
-            logo: 'assets/images/company-logos/bigbasket-enterprises-ltd.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of BigBasket Enterprises Ltd Unlisted Shares. Official Scrip #80 in the Official Directory with ISIN INE058T01010. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE058T01010', 'Official Scrip: #80', 'Sector: Consumer'],
-            overview: 'Institutional allocation and private equity facilitation for BigBasket Enterprises Ltd, operating in the Online Grocery & E-Commerce Retail sector. All trades subject to confirmation.'
-        },
-        {
-            id: 'alternicq',
-            seqNo: 81,
-            name: 'Alternicq Ltd',
-            shortName: 'Alternicq',
-            isin: 'INE435H01023',
-            category: 'Manufacturing',
-            industry: 'Industrial & Plastic Packaging Solutions',
-            logo: 'assets/images/company-logos/alternicq-ltd.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of Alternicq Ltd Unlisted Shares. Official Scrip #81 in the Official Directory with ISIN INE435H01023. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE435H01023', 'Official Scrip: #81', 'Sector: Manufacturing'],
-            overview: 'Institutional allocation and private equity facilitation for Alternicq Ltd, operating in the Industrial & Plastic Packaging Solutions sector. All trades subject to confirmation.'
-        },
-        {
-            id: 'ring-plus-aqua',
-            seqNo: 82,
-            name: 'Ring Plus Aqua Limited',
-            shortName: 'Ring Plus Aqua',
-            isin: 'INE093H01012',
-            category: 'Manufacturing',
-            industry: 'Precision Automotive Gears & Bearings',
-            logo: 'assets/images/company-logos/ring-plus-aqua-limited.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of Ring Plus Aqua Limited Unlisted Shares. Official Scrip #82 in the Official Directory with ISIN INE093H01012. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE093H01012', 'Official Scrip: #82', 'Sector: Manufacturing'],
-            overview: 'Institutional allocation and private equity facilitation for Ring Plus Aqua Limited, operating in the Precision Automotive Gears & Bearings sector. All trades subject to confirmation.'
-        },
-        {
             id: 'carrier-aircon',
             seqNo: 83,
             name: 'Carrier Aircon & Refrigeration Ltd',
@@ -1034,19 +696,6 @@ document.addEventListener('DOMContentLoaded', () => {
             about: 'Meera Associates is a trusted broker and dealer of Carrier Aircon & Refrigeration Ltd Unlisted Shares. Official Scrip #83 in the Official Directory with ISIN INE040I01011. Trades facilitated via compliant off-market depository transfer.',
             highlights: ['ISIN: INE040I01011', 'Official Scrip: #83', 'Sector: Consumer'],
             overview: 'Institutional allocation and private equity facilitation for Carrier Aircon & Refrigeration Ltd, operating in the HVAC, Air Conditioning & Cold Chain sector. All trades subject to confirmation.'
-        },
-        {
-            id: 'bvg-india',
-            seqNo: 84,
-            name: 'BVG India Limited',
-            shortName: 'BVG India',
-            isin: 'INE257H01021',
-            category: 'Infrastructure',
-            industry: 'Integrated Facility & Emergency Services',
-            logo: 'assets/images/company-logos/bvg-india-limited.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of BVG India Limited Unlisted Shares. Official Scrip #84 in the Official Directory with ISIN INE257H01021. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE257H01021', 'Official Scrip: #84', 'Sector: Infrastructure'],
-            overview: 'Institutional allocation and private equity facilitation for BVG India Limited, operating in the Integrated Facility & Emergency Services sector. All trades subject to confirmation.'
         },
         {
             id: 'muthoot-fincorp',
@@ -1086,19 +735,6 @@ document.addEventListener('DOMContentLoaded', () => {
             about: 'Meera Associates is a trusted broker and dealer of India Gold Metaverse Ltd Unlisted Shares. Official Scrip #87 in the Official Directory with ISIN INE0TC001022. Trades facilitated via compliant off-market depository transfer.',
             highlights: ['ISIN: INE0TC001022', 'Official Scrip: #87', 'Sector: Technology'],
             overview: 'Institutional allocation and private equity facilitation for India Gold Metaverse Ltd, operating in the Digital Gold Bullion & Web3 Registry sector. All trades subject to confirmation.'
-        },
-        {
-            id: 'honeywell-electrical',
-            seqNo: 88,
-            name: 'Honeywell Electrical Devices & Systems India Ltd',
-            shortName: 'Honeywell Electrical',
-            isin: 'INE848Y01014',
-            category: 'Manufacturing',
-            industry: 'Electrical Wiring Devices & Automation',
-            logo: 'assets/images/company-logos/honeywell-electrical-devices-and-systems-india-ltd.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of Honeywell Electrical Devices & Systems India Ltd Unlisted Shares. Official Scrip #88 in the Official Directory with ISIN INE848Y01014. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE848Y01014', 'Official Scrip: #88', 'Sector: Manufacturing'],
-            overview: 'Institutional allocation and private equity facilitation for Honeywell Electrical Devices & Systems India Ltd, operating in the Electrical Wiring Devices & Automation sector. All trades subject to confirmation.'
         },
         {
             id: 'kineco',
@@ -1153,32 +789,6 @@ document.addEventListener('DOMContentLoaded', () => {
             overview: 'Institutional allocation and private equity facilitation for House of Kieraya Limited (Furlenco), operating in the Furniture Rental & Lifestyle Re-Commerce sector. All trades subject to confirmation.'
         },
         {
-            id: 'jupiter-intl',
-            seqNo: 93,
-            name: 'Jupiter International Limited',
-            shortName: 'Jupiter International',
-            isin: 'INE467C01027',
-            category: 'Energy',
-            industry: 'Solar Cells & Renewable Energy Manufacturing',
-            logo: 'assets/images/company-logos/jupiter-international-limited.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of Jupiter International Limited Unlisted Shares. Official Scrip #93 in the Official Directory with ISIN INE467C01027. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE467C01027', 'Official Scrip: #93', 'Sector: Energy'],
-            overview: 'Institutional allocation and private equity facilitation for Jupiter International Limited, operating in the Solar Cells & Renewable Energy Manufacturing sector. All trades subject to confirmation.'
-        },
-        {
-            id: 'axles-india',
-            seqNo: 94,
-            name: 'Axles India Limited',
-            shortName: 'Axles India',
-            isin: 'INE701C01011',
-            category: 'Manufacturing',
-            industry: 'Drive Axle Housings & Automotive Components',
-            logo: 'assets/images/company-logos/axles-india-limited.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of Axles India Limited Unlisted Shares. Official Scrip #94 in the Official Directory with ISIN INE701C01011. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE701C01011', 'Official Scrip: #94', 'Sector: Manufacturing'],
-            overview: 'Institutional allocation and private equity facilitation for Axles India Limited, operating in the Drive Axle Housings & Automotive Components sector. All trades subject to confirmation.'
-        },
-        {
             id: 'prisma-global',
             seqNo: 95,
             name: 'Prisma Global Limited (Prisma AI)',
@@ -1229,19 +839,6 @@ document.addEventListener('DOMContentLoaded', () => {
             about: 'Meera Associates is a trusted broker and dealer of IKF Finance Ltd Unlisted Shares. Official Scrip #98 in the Official Directory with ISIN INE859C01033. Trades facilitated via compliant off-market depository transfer.',
             highlights: ['ISIN: INE859C01033', 'Official Scrip: #98', 'Sector: Financial Services'],
             overview: 'Institutional allocation and private equity facilitation for IKF Finance Ltd, operating in the Commercial Vehicle Finance & MSME Loans sector. All trades subject to confirmation.'
-        },
-        {
-            id: 'ncl-holdings',
-            seqNo: 99,
-            name: 'NCL Holdings (A&S) Limited',
-            shortName: 'NCL Holdings',
-            isin: 'INE06DT01010',
-            category: 'Infrastructure',
-            industry: 'Investment Holding & Real Estate',
-            logo: 'assets/images/company-logos/ncl-holdings-a-and-s-limited.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of NCL Holdings (A&S) Limited Unlisted Shares. Official Scrip #99 in the Official Directory with ISIN INE06DT01010. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE06DT01010', 'Official Scrip: #99', 'Sector: Infrastructure'],
-            overview: 'Institutional allocation and private equity facilitation for NCL Holdings (A&S) Limited, operating in the Investment Holding & Real Estate sector. All trades subject to confirmation.'
         },
         {
             id: 'gfcl-ev',
@@ -1309,84 +906,6 @@ document.addEventListener('DOMContentLoaded', () => {
             overview: 'Institutional allocation and private equity facilitation for Madhur Iron & Steel India Limited, operating in the Structural Steel Manufacturing & Trading sector. All trades subject to confirmation.'
         },
         {
-            id: 'rkb-global',
-            seqNo: 105,
-            name: 'RKB Global Limited',
-            shortName: 'RKB Global',
-            isin: 'INE028W01017',
-            category: 'Manufacturing',
-            industry: 'Steel Trading, PEB Fabrication & Industrial Metals',
-            logo: 'assets/images/company-logos/rkb-global-limited.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of RKB Global Limited Unlisted Shares. Official Scrip #105 in the Official Directory with ISIN INE028W01017. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE028W01017', 'Official Scrip: #105', 'Sector: Manufacturing'],
-            overview: 'Institutional allocation and private equity facilitation for RKB Global Limited, operating in the Steel Trading, PEB Fabrication & Industrial Metals sector. All trades subject to confirmation.'
-        },
-        {
-            id: 'prabhudas-lilladher',
-            seqNo: 106,
-            name: 'Prabhudas Lilladher Advisory Services Ltd (PL Capital)',
-            shortName: 'PL Capital',
-            isin: 'INE894K01025',
-            category: 'Financial Services',
-            industry: 'Institutional Equities, Wealth Management & PMS/AIF',
-            logo: 'assets/images/company-logos/prabhudas-lilladher-advisory-services-ltd-pl-capital.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of Prabhudas Lilladher Advisory Services Ltd (PL Capital) Unlisted Shares. Official Scrip #106 in the Official Directory with ISIN INE894K01025. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE894K01025', 'Official Scrip: #106', 'Sector: Financial Services'],
-            overview: 'Institutional allocation and private equity facilitation for Prabhudas Lilladher Advisory Services Ltd (PL Capital), operating in the Institutional Equities, Wealth Management & PMS/AIF sector. All trades subject to confirmation.'
-        },
-        {
-            id: 'inox-neo',
-            seqNo: 107,
-            name: 'Inox Neo Energies Limited',
-            shortName: 'Inox Neo Energies',
-            isin: 'INE1G8T01014',
-            category: 'Energy',
-            industry: 'Renewable Energy IPP, Wind & Solar Hybrid',
-            logo: 'assets/images/company-logos/inox-neo-energies-limited.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of Inox Neo Energies Limited Unlisted Shares. Official Scrip #107 in the Official Directory with ISIN INE1G8T01014. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE1G8T01014', 'Official Scrip: #107', 'Sector: Energy'],
-            overview: 'Institutional allocation and private equity facilitation for Inox Neo Energies Limited, operating in the Renewable Energy IPP, Wind & Solar Hybrid sector. All trades subject to confirmation.'
-        },
-        {
-            id: 'goldi-solar',
-            seqNo: 108,
-            name: 'Goldi Solar Limited',
-            shortName: 'Goldi Solar',
-            isin: 'INE19IG01027',
-            category: 'Energy',
-            industry: 'Solar PV Module Manufacturing & Renewable EPC',
-            logo: 'assets/images/company-logos/goldi-solar-limited.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of Goldi Solar Limited Unlisted Shares. Official Scrip #108 in the Official Directory with ISIN INE19IG01027. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE19IG01027', 'Official Scrip: #108', 'Sector: Energy'],
-            overview: 'Institutional allocation and private equity facilitation for Goldi Solar Limited, operating in the Solar PV Module Manufacturing & Renewable EPC sector. All trades subject to confirmation.'
-        },
-        {
-            id: 'sk-finance',
-            seqNo: 109,
-            name: 'SK Finance Limited',
-            shortName: 'SK Finance',
-            isin: 'INE124N01039',
-            category: 'Financial Services',
-            industry: 'Vehicle Financing & Secured MSME Lending',
-            logo: 'assets/images/company-logos/sk-finance-limited.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of SK Finance Limited Unlisted Shares. Official Scrip #109 in the Official Directory with ISIN INE124N01039. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE124N01039', 'Official Scrip: #109', 'Sector: Financial Services'],
-            overview: 'Institutional allocation and private equity facilitation for SK Finance Limited, operating in the Vehicle Financing & Secured MSME Lending sector. All trades subject to confirmation.'
-        },
-        {
-            id: 'inox-air-products',
-            seqNo: 110,
-            name: 'Inox Air Products Limited',
-            shortName: 'Inox Air Products',
-            isin: 'INE321A01020',
-            category: 'Manufacturing',
-            industry: 'Industrial & Medical Gas Manufacturing',
-            logo: 'assets/images/company-logos/inox-air-products-limited.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of Inox Air Products Limited Unlisted Shares. Official Scrip #110 in the Official Directory with ISIN INE321A01020. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE321A01020', 'Official Scrip: #110', 'Sector: Manufacturing'],
-            overview: 'Institutional allocation and private equity facilitation for Inox Air Products Limited, operating in the Industrial & Medical Gas Manufacturing sector. All trades subject to confirmation.'
-        },
-        {
             id: 'jsr-dynamics',
             seqNo: 111,
             name: 'JSR Dynamics Limited',
@@ -1439,45 +958,6 @@ document.addEventListener('DOMContentLoaded', () => {
             overview: 'Institutional allocation and private equity facilitation for Garuda Aerospace Limited, operating in the Agricultural Drones & Defense UAVs sector. All trades subject to confirmation.'
         },
         {
-            id: 's3v-vascular',
-            seqNo: 115,
-            name: 'S3V Vascular Technologies Limited',
-            shortName: 'S3V Vascular',
-            isin: 'INE0HGT01012',
-            category: 'Healthcare',
-            industry: 'Interventional Medical Devices',
-            logo: 'assets/images/company-logos/s3v-vascular-technologies-limited.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of S3V Vascular Technologies Limited Unlisted Shares. Official Scrip #115 in the Official Directory with ISIN INE0HGT01012. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE0HGT01012', 'Official Scrip: #115', 'Sector: Healthcare'],
-            overview: 'Institutional allocation and private equity facilitation for S3V Vascular Technologies Limited, operating in the Interventional Medical Devices sector. All trades subject to confirmation.'
-        },
-        {
-            id: 'mtandt-rentals',
-            seqNo: 116,
-            name: 'Mtandt Rentals Ltd',
-            shortName: 'Mtandt Rentals',
-            isin: 'INE0BC201010',
-            category: 'Infrastructure',
-            industry: 'Aerial Work Platforms & Equipment Rentals',
-            logo: 'assets/images/company-logos/mtandt-rentals-ltd.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of Mtandt Rentals Ltd Unlisted Shares. Official Scrip #116 in the Official Directory with ISIN INE0BC201010. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE0BC201010', 'Official Scrip: #116', 'Sector: Infrastructure'],
-            overview: 'Institutional allocation and private equity facilitation for Mtandt Rentals Ltd, operating in the Aerial Work Platforms & Equipment Rentals sector. All trades subject to confirmation.'
-        },
-        {
-            id: 'indusind-general',
-            seqNo: 117,
-            name: 'IndusInd General Insurance Company Ltd',
-            shortName: 'IndusInd General Insurance',
-            isin: 'INE124D01014',
-            category: 'Financial Services',
-            industry: 'General Insurance Services',
-            logo: 'assets/images/company-logos/indusind-general-insurance-company-ltd.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of IndusInd General Insurance Company Ltd Unlisted Shares. Official Scrip #117 in the Official Directory with ISIN INE124D01014. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE124D01014', 'Official Scrip: #117', 'Sector: Financial Services'],
-            overview: 'Institutional allocation and private equity facilitation for IndusInd General Insurance Company Ltd, operating in the General Insurance Services sector. All trades subject to confirmation.'
-        },
-        {
             id: 'shaya-polymers',
             seqNo: 118,
             name: 'Shaya Polymers Ltd',
@@ -1517,32 +997,6 @@ document.addEventListener('DOMContentLoaded', () => {
             overview: 'Institutional allocation and private equity facilitation for Airlife Gases Private Limited, operating in the Industrial & Medical Gases sector. All trades subject to confirmation.'
         },
         {
-            id: 'calcutta-stock-exchange',
-            seqNo: 121,
-            name: 'The Calcutta Stock Exchange Limited',
-            shortName: 'Calcutta Stock Exchange',
-            isin: 'INE510I01013',
-            category: 'Financial Services',
-            industry: 'Stock Exchange & Capital Market Infrastructure',
-            logo: 'assets/images/company-logos/the-calcutta-stock-exchange-limited.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of The Calcutta Stock Exchange Limited Unlisted Shares with ISIN INE510I01013. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE510I01013', 'Historic Exchange', 'Sector: Financial Services'],
-            overview: 'Institutional allocation and private equity facilitation for The Calcutta Stock Exchange Limited, operating in Stock Exchange & Market Infrastructure. All trades subject to confirmation.'
-        },
-        {
-            id: 'down-town-hospital',
-            seqNo: 122,
-            name: 'Down Town Hospital Limited',
-            shortName: 'Down Town Hospital',
-            isin: 'INE06NN01012',
-            category: 'Healthcare',
-            industry: 'Multi-Speciality Healthcare & Hospitals',
-            logo: 'assets/images/company-logos/down-town-hospital-limited.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of Down Town Hospital Limited Unlisted Shares with ISIN INE06NN01012. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE06NN01012', 'Multi-Speciality Hospital', 'Sector: Healthcare'],
-            overview: 'Institutional allocation and private equity facilitation for Down Town Hospital Limited, operating in Multi-Speciality Healthcare & Hospitals. All trades subject to confirmation.'
-        },
-        {
             id: 'evergreen-recyclekaro',
             seqNo: 123,
             name: 'Evergreen Recyclekaro (India) Limited',
@@ -1554,32 +1008,6 @@ document.addEventListener('DOMContentLoaded', () => {
             about: 'Meera Associates is a trusted broker and dealer of Evergreen Recyclekaro (India) Limited Unlisted Shares with ISIN INE0HAD01019. Trades facilitated via compliant off-market depository transfer.',
             highlights: ['ISIN: INE0HAD01019', 'Battery & E-Waste Recycling', 'Sector: Energy'],
             overview: 'Institutional allocation and private equity facilitation for Evergreen Recyclekaro (India) Limited, operating in E-Waste & Lithium-Ion Battery Recycling. All trades subject to confirmation.'
-        },
-        {
-            id: 'hindustan-times',
-            seqNo: 124,
-            name: 'The Hindustan Times Limited',
-            shortName: 'Hindustan Times',
-            isin: 'INE946D01010',
-            category: 'Media',
-            industry: 'Print, Digital Media & Publishing',
-            logo: 'assets/images/company-logos/the-hindustan-times-limited.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of The Hindustan Times Limited Unlisted Shares with ISIN INE946D01010. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE946D01010', 'Media & Publishing', 'Sector: Media'],
-            overview: 'Institutional allocation and private equity facilitation for The Hindustan Times Limited, operating in Print, Digital Media & Publishing. All trades subject to confirmation.'
-        },
-        {
-            id: 'hvr-solar',
-            seqNo: 125,
-            name: 'HVR Solar Limited',
-            shortName: 'HVR Solar',
-            isin: 'INE1NDM01010',
-            category: 'Energy',
-            industry: 'Solar PV Modules & Renewable Energy',
-            logo: 'assets/images/company-logos/hvr-solar-ltd.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of HVR Solar Limited Unlisted Shares with ISIN INE1NDM01010. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE1NDM01010', 'Solar Manufacturing', 'Sector: Energy'],
-            overview: 'Institutional allocation and private equity facilitation for HVR Solar Limited, operating in Solar PV Modules & Renewable Energy. All trades subject to confirmation.'
         },
         {
             id: 'jai-mata-engineering',
@@ -1712,71 +1140,6 @@ document.addEventListener('DOMContentLoaded', () => {
             overview: 'Institutional allocation and private equity facilitation for Gamma Rotors Limited, operating in Defence UAVs & Tactical Drone Systems. All trades subject to confirmation.'
         },
         {
-            id: 'hinduja-leyland-finance',
-            seqNo: 136,
-            name: 'Hinduja Leyland Finance Limited',
-            shortName: 'Hinduja Leyland Finance',
-            isin: 'INE146O01014',
-            category: 'Financial Services',
-            industry: 'NBFC — Commercial Vehicle & Asset Finance',
-            logo: 'assets/images/company-logos/hinduja-leyland-finance-limited.png',
-            about: 'Meera Associates is a trusted broker and dealer of Hinduja Leyland Finance Limited Unlisted Shares with ISIN INE146O01014. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE146O01014', 'Hinduja Group NBFC', 'Sector: Financial Services'],
-            overview: 'Institutional allocation and private equity facilitation for Hinduja Leyland Finance Limited, operating in Commercial Vehicle & Asset Finance. All trades subject to confirmation.'
-        },
-        {
-            id: 'claps-oiltech',
-            seqNo: 137,
-            name: 'Claps Oiltech Limited',
-            shortName: 'Claps Oiltech',
-            isin: 'INE0UGF01014',
-            category: 'Energy',
-            industry: 'Biofuels, Industrial Oils & Petroleum Products',
-            logo: 'assets/images/company-logos/claps-oiltech-limited.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of Claps Oiltech Limited Unlisted Shares with ISIN INE0UGF01014. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE0UGF01014', 'Biofuels & Petroleum', 'Sector: Energy'],
-            overview: 'Institutional allocation and private equity facilitation for Claps Oiltech Limited, operating in Biofuels & Industrial Petroleum Products. All trades subject to confirmation.'
-        },
-        {
-            id: 'ctr-manufacturing',
-            seqNo: 138,
-            name: 'CTR Manufacturing Industries Limited',
-            shortName: 'CTR Manufacturing',
-            isin: 'INE372G01038',
-            category: 'Manufacturing',
-            industry: 'Power Transformer Components & Fire Protection',
-            logo: 'assets/images/company-logos/ctr-manufacturing-industries-limited.png',
-            about: 'Meera Associates is a trusted broker and dealer of CTR Manufacturing Industries Limited Unlisted Shares with ISIN INE372G01038. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE372G01038', 'Electrical Engineering', 'Sector: Manufacturing'],
-            overview: 'Institutional allocation and private equity facilitation for CTR Manufacturing Industries Limited, operating in Power Transformer Components & Fire Protection. All trades subject to confirmation.'
-        },
-        {
-            id: 'etrav-tech',
-            seqNo: 139,
-            name: 'E Trav Tech Limited',
-            shortName: 'E Trav Tech',
-            isin: 'INE0NQH01022',
-            category: 'Technology',
-            industry: 'B2B Travel Technology & Airline Consolidation',
-            logo: 'assets/images/company-logos/e-trav-tech-limited.png',
-            about: 'Meera Associates is a trusted broker and dealer of E Trav Tech Limited Unlisted Shares with ISIN INE0NQH01022. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE0NQH01022', 'B2B Travel Tech', 'Sector: Technology'],
-            overview: 'Institutional allocation and private equity facilitation for E Trav Tech Limited, operating in B2B Travel Technology & Aggregation. All trades subject to confirmation.'
-        },
-        {
-            id: 'galaxeye-space',
-            seqNo: 140,
-            name: 'GalaxEye Space Solutions Limited',
-            shortName: 'GalaxEye Space',
-            isin: 'INE11LE01015',
-            category: 'Technology',
-            industry: 'Space-Tech & Multi-Sensor Earth Observation',
-            logo: 'assets/images/company-logos/galaxeye-space-solutions-limited.png',
-            about: 'Meera Associates is a trusted broker and dealer of GalaxEye Space Solutions Limited Unlisted Shares with ISIN INE11LE01015. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE11LE01015', 'OptoSAR Space-Tech', 'Sector: Technology'],
-            overview: 'Institutional allocation and private equity facilitation for GalaxEye Space Solutions Limited, operating in Space-Tech & Earth Observation Satellites. All trades subject to confirmation.'
-        },
-        {
             id: 'esl-steel',
             seqNo: 141,
             name: 'ESL Steel Limited',
@@ -1879,8 +1242,86 @@ document.addEventListener('DOMContentLoaded', () => {
             about: 'Meera Associates is a trusted broker and dealer of Instaworld Foods Limited Unlisted Shares with ISIN INE0XMR01011. Trades facilitated via compliant off-market depository transfer.',
             highlights: ['ISIN: INE0XMR01011', 'FMCG & Food Products', 'Sector: Consumer'],
             overview: 'Institutional allocation and private equity facilitation for Instaworld Foods Limited, operating in FMCG & Packaged Food Products. All trades subject to confirmation.'
+        },
+        {
+            id: 'vivriti-next',
+            seqNo: 149,
+            name: 'Vivriti Next Limited',
+            shortName: 'Vivriti Next',
+            isin: 'IN90OUB01015',
+            category: 'Financial Services',
+            industry: 'Institutional Debt & FinTech Platform',
+            logo: 'assets/images/company-logos/vivriti-next-limited.jpg',
+            about: 'Meera Associates is a trusted broker and dealer of Vivriti Next Limited Unlisted Shares with ISIN IN90OUB01015. Trades facilitated via compliant off-market depository transfer.',
+            highlights: ['ISIN: IN90OUB01015', 'FinTech & Debt Platform', 'Sector: Financial Services'],
+            overview: 'Institutional allocation and private equity facilitation for Vivriti Next Limited, operating in Institutional Debt & FinTech Platform. All trades subject to confirmation.'
+        },
+        {
+            id: 'sundrops-energia',
+            seqNo: 150,
+            name: 'Sun Drops Energia Limited',
+            shortName: 'Sun Drops Energia',
+            isin: 'INE0H1U01025',
+            category: 'Energy',
+            industry: 'Solar & Renewable Power Generation',
+            logo: 'assets/images/company-logos/sun-drops-energia-limited.jpg',
+            about: 'Meera Associates is a trusted broker and dealer of Sun Drops Energia Limited Unlisted Shares with ISIN INE0H1U01025. Trades facilitated via compliant off-market depository transfer.',
+            highlights: ['ISIN: INE0H1U01025', 'KP Group Renewable Arm', 'Sector: Energy'],
+            overview: 'Institutional allocation and private equity facilitation for Sun Drops Energia Limited, operating in Solar & Renewable Power Generation. All trades subject to confirmation.'
+        },
+        {
+            id: 'maverick-simulation',
+            seqNo: 151,
+            name: 'Maverick Simulation Solutions Limited',
+            shortName: 'Maverick Simulation',
+            isin: 'INE1BEQ01014',
+            category: 'Technology',
+            industry: 'Defence & Aviation Simulation Systems',
+            logo: 'assets/images/company-logos/maverick-simulation-solutions-limited.jpg',
+            about: 'Meera Associates is a trusted broker and dealer of Maverick Simulation Solutions Limited Unlisted Shares with ISIN INE1BEQ01014. Trades facilitated via compliant off-market depository transfer.',
+            highlights: ['ISIN: INE1BEQ01014', 'Defence Simulation', 'Sector: Technology'],
+            overview: 'Institutional allocation and private equity facilitation for Maverick Simulation Solutions Limited, operating in Defence & Aviation Simulation Systems. All trades subject to confirmation.'
+        },
+        {
+            id: 'kusum-industrial-gases',
+            seqNo: 152,
+            name: 'Kusum Industrial Gases Limited',
+            shortName: 'Kusum Industrial Gases',
+            isin: 'INE493C01015',
+            category: 'Manufacturing',
+            industry: 'Industrial & Specialty Gases',
+            logo: 'assets/images/company-logos/kusum-industrial-gases-ltd.jpg',
+            about: 'Meera Associates is a trusted broker and dealer of Kusum Industrial Gases Limited Unlisted Shares with ISIN INE493C01015. Trades facilitated via compliant off-market depository transfer.',
+            highlights: ['ISIN: INE493C01015', 'Industrial Gases', 'Sector: Manufacturing'],
+            overview: 'Institutional allocation and private equity facilitation for Kusum Industrial Gases Limited, operating in Industrial & Specialty Gases. All trades subject to confirmation.'
+        },
+        {
+            id: 'paymate-india',
+            seqNo: 153,
+            name: 'PayMate India Limited',
+            shortName: 'PayMate India',
+            isin: 'INE08J501021',
+            category: 'Financial Services',
+            industry: 'B2B Digital Payments & FinTech',
+            logo: 'assets/images/company-logos/paymate-india-limited.jpg',
+            about: 'Meera Associates is a trusted broker and dealer of PayMate India Limited Unlisted Shares with ISIN INE08J501021. Trades facilitated via compliant off-market depository transfer.',
+            highlights: ['ISIN: INE08J501021', 'B2B FinTech Payments', 'Sector: Financial Services'],
+            overview: 'Institutional allocation and private equity facilitation for PayMate India Limited, operating in B2B Digital Payments & FinTech. All trades subject to confirmation.'
+        },
+        {
+            id: 'ticker',
+            seqNo: 154,
+            name: 'Ticker Limited',
+            shortName: 'Ticker',
+            isin: 'INE0JS401010',
+            category: 'Technology',
+            industry: 'Financial Market Data & Analytics',
+            logo: 'assets/images/company-logos/ticker-limited.jpg',
+            about: 'Meera Associates is a trusted broker and dealer of Ticker Limited Unlisted Shares with ISIN INE0JS401010. Trades facilitated via compliant off-market depository transfer.',
+            highlights: ['ISIN: INE0JS401010', 'Market Data & Analytics', 'Sector: Technology'],
+            overview: 'Institutional allocation and private equity facilitation for Ticker Limited, operating in Financial Market Data & Analytics. All trades subject to confirmation.'
         }
-    ];
+        ];
 
     // Extended Unlisted Scrips Table Directory (deduplicated; excluded from blocks below)
     const rawTableScripsData = [
@@ -1900,7 +1341,6 @@ document.addEventListener('DOMContentLoaded', () => {
         { isin: 'INE527A01014', name: 'GKN DRIVELINE (INDIA) LIMITED' },
         { isin: 'INE678L01012', name: 'INDIAN COMMODITY EXCHANGE LTD.' },
         { isin: 'INE361G01015', name: 'J. K. INVESTO TRADE (INDIA) LIMITED' },
-        { isin: 'INE493C01015', name: 'KUSUM INDUSTRIAL GASES LTD' },
         { isin: 'INE087D01013', name: 'MAHARAJA SHREE UMAID MILLS LIMITED' },
         { isin: 'INE0QWL01025', name: 'AITMC VENTURES LTD' },
         { isin: 'INE111G01014', name: 'JARDINE HENDERSON LIMITED' },
@@ -1925,7 +1365,6 @@ document.addEventListener('DOMContentLoaded', () => {
         { isin: 'INE361N01011', name: 'PARRY AGRO' },
         { isin: 'INE057F01011', name: 'PNB FINANCE & INDUSTRIES LIMITED' },
         { isin: 'INE101F01017', name: 'PREMIER CRYOGENICS LTD' },
-        { isin: 'INE08J501021', name: 'PAYMATE INDIA LIMITED' },
         { isin: 'INE308U01017', name: 'INKEL LIMITED' },
         { isin: 'INE01LF01013', name: 'ROOTS MULTICLEAN LIMITED' },
         { isin: 'INE826F01019', name: 'RYDAK SYNDICATE LIMITED' },
@@ -1939,17 +1378,62 @@ document.addEventListener('DOMContentLoaded', () => {
         { isin: 'INE0T0H01020', name: 'DELTA GALAXY ENGINEERING-SER-LTD' },
         { isin: 'INE00FO01027', name: 'VANAZ ENGINEERS LTD' },
         { isin: 'INE0U5I01016', name: 'SOLAR91 CLEANTECH LIMITED' },
-        { isin: 'INE0JS401010', name: 'TICKER LIMITED' },
         { isin: 'INE0G1R01014', name: 'SHRENI SHARES LIMITED' },
         { isin: 'INE142401012', name: 'HIMALAYAN HELI SERVICES LIMITED' },
         { isin: 'INE404C01012', name: 'AMOL MINECHEM LIMITED' },
-        { isin: 'INE0H1U01025', name: 'SUN DROPS ENERGIA LIMITED' },
-        { isin: 'INE1BEQ01014', name: 'MAVERICK SIMULATION SOLUTIONS LIMITED' },
-        { isin: 'INE0OUB01017', name: 'VIVRITI NEXT LIMITED' },
         { isin: 'INE0T9101011', name: 'ADIANCE TECHNOLOGIES LTD' },
         { isin: 'INE0VWW01014', name: 'INVADE AGRO LIMITED' },
-        { isin: 'INE2OKH01011', name: 'INVADE MILLS LIMITED' }
-    ];
+        { isin: 'INE2OKH01011', name: 'INVADE MILLS LIMITED' },
+        { isin: 'INE0EEI01017', name: 'Pharmed Limited' },
+        { isin: 'INE838A01015', name: 'Apollo Green Energy Ltd' },
+        { isin: 'INE178Z01013', name: 'Goa Shipyard Ltd' },
+        { isin: 'INE0Q0K01019', name: 'Rapido' },
+        { isin: 'INE1CNX01019', name: 'Shakti Infra Pvt. Ltd' },
+        { isin: 'INE884Q01015', name: 'Midland Microfinance Ltd' },
+        { isin: 'INE03IE01018', name: 'Milton Cycle Industries Limited' },
+        { isin: 'INE155D01018', name: 'Schneider Electric President Systems Limited' },
+        { isin: 'INE02YY01015', name: 'Elofic Industries Ltd' },
+        { isin: 'INE431D01013', name: 'Hella India Lighting Limited' },
+        { isin: 'INE743B01015', name: 'India Carbon Limited' },
+        { isin: 'INE01CY01013', name: 'ICL Fincorp Limited' },
+        { isin: 'INE0UJK01018', name: 'RRP Electronics Limited' },
+        { isin: 'INE031H01012', name: 'SAN Engineering & Locomotive Co. Limited' },
+        { isin: 'INE328E01027', name: 'Ramaraju Surgical Cotton Mills Limited' },
+        { isin: 'INE365Z01016', name: 'Sri Vishnu Shankar Mill Limited' },
+        { isin: 'INE651L01019', name: 'MIL Industries Limited' },
+        { isin: 'INE923S01017', name: 'Hicks Thermometers (India) Ltd' },
+        { isin: 'INE052F01012', name: 'C&S Electric Limited' },
+        { isin: 'INE041101010', name: 'Empire Spices & Foods Limited' },
+        { isin: 'INE705H01011', name: 'Mohindra Fasteners Limited' },
+        { isin: 'INE01US01017', name: 'Digvijay Finlease Ltd' },
+        { isin: 'INE0PO201010', name: 'Matrix Gas & Renewables Ltd' },
+        { isin: 'INE058T01010', name: 'BigBasket Enterprises Ltd' },
+        { isin: 'INE435H01023', name: 'Alternicq Ltd' },
+        { isin: 'INE093H01012', name: 'Ring Plus Aqua Limited' },
+        { isin: 'INE257H01021', name: 'BVG India Limited' },
+        { isin: 'INE848Y01014', name: 'Honeywell Electrical Devices & Systems India Ltd' },
+        { isin: 'INE467C01027', name: 'Jupiter International Limited' },
+        { isin: 'INE701C01011', name: 'Axles India Limited' },
+        { isin: 'INE06DT01010', name: 'NCL Holdings (A&S) Limited' },
+        { isin: 'INE028W01017', name: 'RKB Global Limited' },
+        { isin: 'INE894K01025', name: 'Prabhudas Lilladher Advisory Services Ltd (PL Capital)' },
+        { isin: 'INE1G8T01014', name: 'Inox Neo Energies Limited' },
+        { isin: 'INE19IG01027', name: 'Goldi Solar Limited' },
+        { isin: 'INE124N01039', name: 'SK Finance Limited' },
+        { isin: 'INE321A01020', name: 'Inox Air Products Limited' },
+        { isin: 'INE0HGT01012', name: 'S3V Vascular Technologies Limited' },
+        { isin: 'INE0BC201010', name: 'Mtandt Rentals Ltd' },
+        { isin: 'INE124D01014', name: 'IndusInd General Insurance Company Ltd' },
+        { isin: 'INE510I01013', name: 'The Calcutta Stock Exchange Limited' },
+        { isin: 'INE06NN01012', name: 'Down Town Hospital Limited' },
+        { isin: 'INE946D01010', name: 'The Hindustan Times Limited' },
+        { isin: 'INE1NDM01010', name: 'HVR Solar Limited' },
+        { isin: 'INE146O01014', name: 'Hinduja Leyland Finance Limited' },
+        { isin: 'INE0UGF01014', name: 'Claps Oiltech Limited' },
+        { isin: 'INE372G01038', name: 'CTR Manufacturing Industries Limited' },
+        { isin: 'INE0NQH01022', name: 'E Trav Tech Limited' },
+        { isin: 'INE11LE01015', name: 'GalaxEye Space Solutions Limited' }
+        ];
 
     // Deduplicate table scrips by ISIN and exclude any matching company from the blocks grid
     const tableIsinSet = new Set();
@@ -2327,6 +1811,9 @@ document.addEventListener('DOMContentLoaded', () => {
         'mtandtrentals': 'scripts/mtandtrentals/mtandtrentals.html',
         'indusind-general': 'scripts/indusindgeneral/indusindgeneral.html',
         'indusindgeneral': 'scripts/indusindgeneral/indusindgeneral.html',
+        'kusum-industrial-gases': 'scripts/kusumindustrialgases/kusumindustrialgases.html',
+        'paymate-india': 'scripts/paymateindia/paymateindia.html',
+        'ticker': 'scripts/tickerlimited/tickerlimited.html',
         'airlife-gases': 'scripts/airlifegases/airlifegases.html',
         'calcutta-stock-exchange': 'scripts/calcuttastockexchange/calcuttastockexchange.html',
         'down-town-hospital': 'scripts/downtownhospital/downtownhospital.html',
