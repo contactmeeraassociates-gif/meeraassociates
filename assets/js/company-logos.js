@@ -1371,6 +1371,72 @@
         "name": "INVADE MILLS LIMITED",
         "path": "assets/images/company-logos/invade-mills-limited.jpg",
         "sourceUrl": "https://www.meeraassociates.co.in/assets/images/unlisted-shares/us-236.jpg"
+    },
+    "INE155K01013": {
+        "isin": "INE155K01013",
+        "id": "orbis-financial",
+        "name": "Orbis Financial Corporation Limited",
+        "path": "assets/images/company-logos/orbis-financial.png"
+    },
+    "INE146O01014": {
+        "isin": "INE146O01014",
+        "id": "hinduja-leyland-finance",
+        "name": "Hinduja Leyland Finance Limited",
+        "path": "assets/images/company-logos/hinduja-leyland-finance-limited.png"
+    },
+    "INE372G01038": {
+        "isin": "INE372G01038",
+        "id": "ctr-manufacturing",
+        "name": "CTR Manufacturing Industries Limited",
+        "path": "assets/images/company-logos/ctr-manufacturing-industries-limited.png"
+    },
+    "INE0NQH01022": {
+        "isin": "INE0NQH01022",
+        "id": "etrav-tech",
+        "name": "E Trav Tech Limited",
+        "path": "assets/images/company-logos/e-trav-tech-limited.png"
+    },
+    "INE11LE01015": {
+        "isin": "INE11LE01015",
+        "id": "galaxeye-space",
+        "name": "GalaxEye Space Solutions Limited",
+        "path": "assets/images/company-logos/galaxeye-space-solutions-limited.png"
+    },
+    "INE481K01021": {
+        "isin": "INE481K01021",
+        "id": "esl-steel",
+        "name": "ESL Steel Limited",
+        "path": "assets/images/company-logos/esl-steel-limited.png"
+    },
+    "INE665C01026": {
+        "isin": "INE665C01026",
+        "id": "hindustan-engineering",
+        "name": "Hindustan Engineering and Industries Ltd",
+        "path": "assets/images/company-logos/hindustan-engineering-and-industries-ltd.png"
+    },
+    "INE1ZSB01015": {
+        "isin": "INE1ZSB01015",
+        "id": "yotta-data-services",
+        "name": "Yotta Data Services Private Limited",
+        "path": "assets/images/company-logos/yotta-data-services-ltd.svg"
+    },
+    "INE0J8D01024": {
+        "isin": "INE0J8D01024",
+        "id": "krasny-defence",
+        "name": "Krasny Defence Technologies Limited",
+        "path": "assets/images/company-logos/krasny-defence-technologies-limited.jpg"
+    },
+    "INE466A01015": {
+        "isin": "INE466A01015",
+        "id": "bharat-hotels",
+        "name": "Bharat Hotels Limited (The LaLiT)",
+        "path": "assets/images/company-logos/bharat-hotels-limited.png"
+    },
+    "INE1K1L01010": {
+        "isin": "INE1K1L01010",
+        "id": "veremax-technologies",
+        "name": "Veremax Technologie Services Limited",
+        "path": "assets/images/company-logos/veremax-technologies.png"
     }
 };
 
@@ -2172,6 +2238,72 @@
         "name": "Shaya Polymers Ltd",
         "path": "assets/images/company-logos/shaya-polymers-ltd.jpg",
         "sourceUrl": "https://www.meeraassociates.co.in/assets/images/unlisted-shares/us-237.jpg"
+    },
+    "orbis-financial": {
+        "isin": "INE155K01013",
+        "id": "orbis-financial",
+        "name": "Orbis Financial Corporation Limited",
+        "path": "assets/images/company-logos/orbis-financial.png"
+    },
+    "hinduja-leyland-finance": {
+        "isin": "INE146O01014",
+        "id": "hinduja-leyland-finance",
+        "name": "Hinduja Leyland Finance Limited",
+        "path": "assets/images/company-logos/hinduja-leyland-finance-limited.png"
+    },
+    "ctr-manufacturing": {
+        "isin": "INE372G01038",
+        "id": "ctr-manufacturing",
+        "name": "CTR Manufacturing Industries Limited",
+        "path": "assets/images/company-logos/ctr-manufacturing-industries-limited.png"
+    },
+    "etrav-tech": {
+        "isin": "INE0NQH01022",
+        "id": "etrav-tech",
+        "name": "E Trav Tech Limited",
+        "path": "assets/images/company-logos/e-trav-tech-limited.png"
+    },
+    "galaxeye-space": {
+        "isin": "INE11LE01015",
+        "id": "galaxeye-space",
+        "name": "GalaxEye Space Solutions Limited",
+        "path": "assets/images/company-logos/galaxeye-space-solutions-limited.png"
+    },
+    "esl-steel": {
+        "isin": "INE481K01021",
+        "id": "esl-steel",
+        "name": "ESL Steel Limited",
+        "path": "assets/images/company-logos/esl-steel-limited.png"
+    },
+    "hindustan-engineering": {
+        "isin": "INE665C01026",
+        "id": "hindustan-engineering",
+        "name": "Hindustan Engineering and Industries Ltd",
+        "path": "assets/images/company-logos/hindustan-engineering-and-industries-ltd.png"
+    },
+    "yotta-data-services": {
+        "isin": "INE1ZSB01015",
+        "id": "yotta-data-services",
+        "name": "Yotta Data Services Private Limited",
+        "path": "assets/images/company-logos/yotta-data-services-ltd.svg"
+    },
+    "krasny-defence": {
+        "isin": "INE0J8D01024",
+        "id": "krasny-defence",
+        "name": "Krasny Defence Technologies Limited",
+        "path": "assets/images/company-logos/krasny-defence-technologies-limited.jpg"
+    },
+    "bharat-hotels": {
+        "isin": "INE466A01015",
+        "id": "bharat-hotels",
+        "name": "Bharat Hotels Limited (The LaLiT)",
+        "path": "assets/images/company-logos/bharat-hotels-limited.png"
+    },
+    "veremax-technologies": {
+        "isin": "INE1K1L01010",
+        "id": "veremax-technologies",
+        "name": "Veremax Technologie Services Limited",
+        "path": "assets/images/company-logos/veremax-technologies.png"
     }
 };
 

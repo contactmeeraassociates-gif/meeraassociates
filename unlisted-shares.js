@@ -1719,7 +1719,7 @@ document.addEventListener('DOMContentLoaded', () => {
             isin: 'INE146O01014',
             category: 'Financial Services',
             industry: 'NBFC — Commercial Vehicle & Asset Finance',
-            logo: 'assets/images/company-logos/hinduja-leyland-finance-limited.jpg',
+            logo: 'assets/images/company-logos/hinduja-leyland-finance-limited.png',
             about: 'Meera Associates is a trusted broker and dealer of Hinduja Leyland Finance Limited Unlisted Shares with ISIN INE146O01014. Trades facilitated via compliant off-market depository transfer.',
             highlights: ['ISIN: INE146O01014', 'Hinduja Group NBFC', 'Sector: Financial Services'],
             overview: 'Institutional allocation and private equity facilitation for Hinduja Leyland Finance Limited, operating in Commercial Vehicle & Asset Finance. All trades subject to confirmation.'
@@ -1745,7 +1745,7 @@ document.addEventListener('DOMContentLoaded', () => {
             isin: 'INE372G01038',
             category: 'Manufacturing',
             industry: 'Power Transformer Components & Fire Protection',
-            logo: 'assets/images/company-logos/ctr-manufacturing-industries-limited.jpg',
+            logo: 'assets/images/company-logos/ctr-manufacturing-industries-limited.png',
             about: 'Meera Associates is a trusted broker and dealer of CTR Manufacturing Industries Limited Unlisted Shares with ISIN INE372G01038. Trades facilitated via compliant off-market depository transfer.',
             highlights: ['ISIN: INE372G01038', 'Electrical Engineering', 'Sector: Manufacturing'],
             overview: 'Institutional allocation and private equity facilitation for CTR Manufacturing Industries Limited, operating in Power Transformer Components & Fire Protection. All trades subject to confirmation.'
@@ -1758,7 +1758,7 @@ document.addEventListener('DOMContentLoaded', () => {
             isin: 'INE0NQH01022',
             category: 'Technology',
             industry: 'B2B Travel Technology & Airline Consolidation',
-            logo: 'assets/images/company-logos/e-trav-tech-limited.jpg',
+            logo: 'assets/images/company-logos/e-trav-tech-limited.png',
             about: 'Meera Associates is a trusted broker and dealer of E Trav Tech Limited Unlisted Shares with ISIN INE0NQH01022. Trades facilitated via compliant off-market depository transfer.',
             highlights: ['ISIN: INE0NQH01022', 'B2B Travel Tech', 'Sector: Technology'],
             overview: 'Institutional allocation and private equity facilitation for E Trav Tech Limited, operating in B2B Travel Technology & Aggregation. All trades subject to confirmation.'
@@ -1771,7 +1771,7 @@ document.addEventListener('DOMContentLoaded', () => {
             isin: 'INE11LE01015',
             category: 'Technology',
             industry: 'Space-Tech & Multi-Sensor Earth Observation',
-            logo: 'assets/images/company-logos/galaxeye-space-solutions-limited.jpg',
+            logo: 'assets/images/company-logos/galaxeye-space-solutions-limited.png',
             about: 'Meera Associates is a trusted broker and dealer of GalaxEye Space Solutions Limited Unlisted Shares with ISIN INE11LE01015. Trades facilitated via compliant off-market depository transfer.',
             highlights: ['ISIN: INE11LE01015', 'OptoSAR Space-Tech', 'Sector: Technology'],
             overview: 'Institutional allocation and private equity facilitation for GalaxEye Space Solutions Limited, operating in Space-Tech & Earth Observation Satellites. All trades subject to confirmation.'
@@ -1784,7 +1784,7 @@ document.addEventListener('DOMContentLoaded', () => {
             isin: 'INE481K01021',
             category: 'Manufacturing',
             industry: 'Integrated Steel & Ductile Iron Pipes',
-            logo: 'assets/images/company-logos/esl-steel-limited.jpg',
+            logo: 'assets/images/company-logos/esl-steel-limited.png',
             about: 'Meera Associates is a trusted broker and dealer of ESL Steel Limited Unlisted Shares with ISIN INE481K01021. Trades facilitated via compliant off-market depository transfer.',
             highlights: ['ISIN: INE481K01021', 'Vedanta Group Subsidiary', 'Sector: Manufacturing'],
             overview: 'Institutional allocation and private equity facilitation for ESL Steel Limited, operating in Integrated Steel & Ductile Iron Pipes. All trades subject to confirmation.'
@@ -1797,7 +1797,7 @@ document.addEventListener('DOMContentLoaded', () => {
             isin: 'INE665C01026',
             category: 'Manufacturing',
             industry: 'Railway Rolling Stock, Foundries & Chemicals',
-            logo: 'assets/images/company-logos/hindustan-engineering-and-industries-ltd.jpg',
+            logo: 'assets/images/company-logos/hindustan-engineering-and-industries-ltd.png',
             about: 'Meera Associates is a trusted broker and dealer of Hindustan Engineering and Industries Ltd Unlisted Shares with ISIN INE665C01026. Trades facilitated via compliant off-market depository transfer.',
             highlights: ['ISIN: INE665C01026', 'Railway & Heavy Engineering', 'Sector: Manufacturing'],
             overview: 'Institutional allocation and private equity facilitation for Hindustan Engineering and Industries Ltd, operating in Railway Wagons, Foundries & Chemicals. All trades subject to confirmation.'
@@ -1823,7 +1823,7 @@ document.addEventListener('DOMContentLoaded', () => {
             isin: 'INE1ZSB01015',
             category: 'Technology',
             industry: 'Hyperscale Data Centers, Cloud & AI Infrastructure',
-            logo: 'assets/images/company-logos/yotta-data-services-ltd.jpg',
+            logo: 'assets/images/company-logos/yotta-data-services-ltd.svg',
             about: 'Meera Associates is a trusted broker and dealer of Yotta Data Services Private Limited Unlisted Shares with ISIN INE1ZSB01015. Trades facilitated via compliant off-market depository transfer.',
             highlights: ['ISIN: INE1ZSB01015', 'Hiranandani Group', 'Sector: Technology'],
             overview: 'Institutional allocation and private equity facilitation for Yotta Data Services Private Limited, operating in Hyperscale Data Centers, Cloud & AI Infrastructure. All trades subject to confirmation.'
@@ -1849,7 +1849,7 @@ document.addEventListener('DOMContentLoaded', () => {
             isin: 'INE466A01015',
             category: 'Consumer',
             industry: 'Luxury Hospitality, Hotels & Resorts',
-            logo: 'assets/images/company-logos/bharat-hotels-limited.jpg',
+            logo: 'assets/images/company-logos/bharat-hotels-limited.png',
             about: 'Meera Associates is a trusted broker and dealer of Bharat Hotels Limited (The LaLiT) Unlisted Shares with ISIN INE466A01015. Trades facilitated via compliant off-market depository transfer.',
             highlights: ['ISIN: INE466A01015', 'The LaLiT Hospitality Group', 'Sector: Consumer'],
             overview: 'Institutional allocation and private equity facilitation for Bharat Hotels Limited (The LaLiT), operating in Luxury Hospitality, Hotels & Resorts. All trades subject to confirmation.'
@@ -1862,7 +1862,7 @@ document.addEventListener('DOMContentLoaded', () => {
             isin: 'INE1K1L01010',
             category: 'Technology',
             industry: 'Telecom Infrastructure, EPC & O&M Services',
-            logo: 'assets/images/company-logos/veremax-technologies.jpg',
+            logo: 'assets/images/company-logos/veremax-technologies.png',
             about: 'Meera Associates is a trusted broker and dealer of Veremax Technologie Services Limited Unlisted Shares with ISIN INE1K1L01010. Trades facilitated via compliant off-market depository transfer.',
             highlights: ['ISIN: INE1K1L01010', '5G, Fiber & EV Infra EPC', 'Sector: Technology'],
             overview: 'Institutional allocation and private equity facilitation for Veremax Technologie Services Limited, operating in Telecom Infrastructure, EPC & O&M Services. All trades subject to confirmation.'
