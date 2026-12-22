@@ -1,0 +1,103 @@
+﻿NO | COMPANY NAME | ISIN | LOCATION
+--------------------------------------------------------------------------------
+1 | Power Exchange India Limited (PXIL) | INE03N601010 | scripts/pxil/pxil.html
+2 | National Commodity & Derivatives Exchange Ltd (NCDEX) | INE127G01010 | scripts/ncdex/ncdex.html
+3 | Sterlite Electric Ltd (Sterlite Power) | INE110V01015 | scripts/sterlitepower/sterlitepower.html
+4 | National E-Repository Ltd (NeRL) | INE878X01013 | scripts/nerl/nerl.html
+5 | Anugraha Valve Casting Ltd | INE629Z01015 | scripts/anugrahavalve/anugrahavalve.html
+6 | RRP S4E Innovation | INE09FT01019 | scripts/rrps4e/rrps4e.html
+7 | Good Luck Defence & Aerospace Ltd | INE0S7401019 | scripts/goodluckdefence/goodluckdefence.html
+8 | Rite Water Solutions (India) Limited | INE235Q01028 | scripts/ritewater/ritewater.html
+9 | Greenzo Energy India Ltd | INE0OA401013 | scripts/greenzoenergy/greenzoenergy.html
+10 | InCred Capital Financial Services Ltd | INE01WI01014 | scripts/incredcapital/incredcapital.html
+11 | Metropolitan Stock Exchange of India Ltd (MSE) | INE312K01010 | scripts/msei/msei.html
+12 | Motilal Oswal Home Finance Ltd | INE658R01011 | scripts/motilaloswalhf/motilaloswalhf.html
+13 | Hindustan Power Exchange Ltd (HPX) | INE07WD01012 | scripts/hpx/hpx.html
+14 | Sterlite Grid 5 Ltd | INE03QT01027 | scripts/sterlitegrid5/sterlitegrid5.html
+15 | TRL Krosaki Refractories Ltd | INE012L01014 | scripts/trlkrosaki/trlkrosaki.html
+16 | Hella Infra Market (Infra.Market) | INE06E501010 | scripts/hellainfra/hellainfra.html
+17 | Parag Parikh Financial Advisory Services Ltd (PPFAS) | INE0FGC01012 | scripts/ppfas/ppfas.html
+18 | Indofil Industries Ltd | INE071I01016 | scripts/indofil/indofil.html
+19 | Polymatech Electronics Ltd | INE0OLN01029 | scripts/polymatech/polymatech.html
+20 | Taparia Tools Ltd | INE614R01014 | scripts/tapariatools/tapariatools.html
+21 | PharmEasy (API Holdings Pvt Ltd) | INE0DJ201029 | scripts/apiholdings/apiholdings.html
+22 | Nayara Energy Ltd | INE011A01019 | scripts/nayaraenergy/nayaraenergy.html
+23 | Indian Gas Exchange Ltd (IGX) | INE0BI301012 | scripts/igx/igx.html
+24 | Care Health Insurance Ltd | INE119J01011 | scripts/carehealth/carehealth.html
+25 | Hero FinCorp Ltd | INE957N01016 | scripts/herofincorp/herofincorp.html
+26 | Mohan Meakin Ltd (Breweries) | INE136D01018 | scripts/mohanmeakin/mohanmeakin.html
+27 | Frick India Ltd | INE499C01012 | scripts/frickindia/frickindia.html
+28 | HDFC Securities Pvt. Ltd. | INE700G01014 | scripts/hdfcsecurities/hdfcsecurities.html
+29 | NCL Buildtek Ltd | INE243S01010 | scripts/nclbuildtek/nclbuildtek.html
+30 | Chennai Super Kings Cricket Ltd (CSK) | INE852S01026 | scripts/csk/csk.html
+31 | B9 Bira Beverages Private Limited | INE833U01014 | scripts/bira91/bira91.html
+32 | Merino Industries Ltd | INE662B01017 | scripts/merino/merino.html
+33 | Maharashtra Knowledge Corporation Limited (MKCL) | INE03KR01016 | scripts/mkcl/mkcl.html
+34 | Capgemini Technology Services India Ltd | INE177B01032 | scripts/capgemini/capgemini.html
+35 | Cochin International Airport Ltd (CIAL) | INE02KH01019 | scripts/cial/cial.html
+36 | Utkarsh Core Invest | INE396P01012 | scripts/utkarshcore/utkarshcore.html
+37 | Indian Potash Ltd | INE863S01015 | scripts/indianpotash/indianpotash.html
+38 | Versuni | INE0FO801019 | scripts/versuni/versuni.html
+39 | Assam Carbon Products Ltd | INE496C01018 | scripts/assamcarbon/assamcarbon.html
+40 | Goodluck Green Energy Limited | INE14Z701011 | scripts/goodluckgreen/goodluckgreen.html
+41 | Philips India Ltd | INE319A01016 | scripts/philipsindia/philipsindia.html
+42 | Martin and Harris Laboratories Ltd | INE03VV01015 | scripts/martinharris/martinharris.html
+43 | Signify Innovation India Ltd | INE045U01015 | scripts/signify/signify.html
+44 | GH2 Solar Ltd | INE1FAE01019 | scripts/gh2solar/gh2solar.html
+45 | Fino Pay Tech Ltd | INE511I01011 | scripts/finopaytech/finopaytech.html
+46 | Roop Ultrasonix Ltd | INE01QU01011 | scripts/roopultrasonix/roopultrasonix.html
+47 | Lava International Ltd | INE745X01022 | scripts/lavaintl/lavaintl.html
+48 | Inox Leasing & Finance Ltd | INE608E01014 | scripts/inoxleasing/inoxleasing.html
+49 | Kannur International Airport Ltd | INE02Y401013 | scripts/kannurairport/kannurairport.html
+50 | Zepto Ltd | INE143401029 | scripts/zepto/zepto.html
+51 | Imagine Marketing Limited (boAt) | INE03AV01027 | scripts/boat/boat.html
+52 | Onix Renewable Ltd | INE0TG701015 | scripts/onixrenewable/onixrenewable.html
+53 | Carrier Aircon & Refrigeration Ltd | INE040I01011 | scripts/carrier/carrier.html
+54 | Muthoot Fincorp Ltd | INE549K01025 | scripts/muthootfincorp/muthootfincorp.html
+55 | Sunday Proptech Limited | INE1DBV01024 | scripts/sundayproptech/sundayproptech.html
+56 | India Gold Metaverse Ltd | INE0TC001022 | scripts/indiagold/indiagold.html
+57 | Kineco Ltd | INE139Y01018 | scripts/kineco/kineco.html
+58 | ASK Investment Managers Ltd | INE925L01025 | scripts/askinvestment/askinvestment.html
+59 | Royalcare Super Speciality Hospital Limited | INE02C801010 | scripts/royalcare/royalcare.html
+60 | House of Kieraya Limited (Furlenco) | INE467V01019 | scripts/furlenco/furlenco.html
+61 | Prisma Global Limited (Prisma AI) | INE0B2O01014 | scripts/prismaglobal/prismaglobal.html
+62 | Veeda Clinical Research Limited | INE01HQ01026 | scripts/veedaclinical/veedaclinical.html
+63 | India Exposition Mart (IEML) | INE01JH01021 | scripts/indiaexposition/indiaexposition.html
+64 | IKF Finance Ltd | INE859C01033 | scripts/ikffinance/ikffinance.html
+65 | GFCL EV Products Limited | INE0KA501014 | scripts/gfclev/gfclev.html
+66 | Manipal Housing Finance Syndicate Limited | INE03Y801013 | scripts/manipalhousing/manipalhousing.html
+67 | 63SATS Cybertech Limited | INE1JOJ01011 | scripts/63sats/63sats.html
+68 | Berar Finance Limited | INE998Y01017 | scripts/berarfinance/berarfinance.html
+69 | Madhur Iron & Steel India Limited | INE0TO301014 | scripts/madhuriron/madhuriron.html
+70 | JSR Dynamics Limited | INE0JFD01014 | scripts/jsrdynamics/jsrdynamics.html
+71 | Hindon Mercantile Limited | INE08GI01012 | scripts/hindonmercantile/hindonmercantile.html
+72 | InSolare Energy Limited | INE0TSJ01021 | scripts/insolare/insolare.html
+73 | Garuda Aerospace Limited | INE0REL01021 | scripts/garudaaerospace/garudaaerospace.html
+74 | Shaya Polymers Ltd | INE0QHS01013 | scripts/shayapolymers/shayapolymers.html
+75 | Orbis Financial Corporation Limited | INE155K01013 | scripts/orbisfinancial/orbisfinancial.html
+76 | Airlife Gases Private Limited | INE1G0001017 | scripts/airlifegases/airlifegases.html
+77 | Evergreen Recyclekaro (India) Limited | INE0HAD01019 | scripts/recyclekaro/recyclekaro.html
+78 | Jai Mata Engineering Limited | INE0E4L01013 | scripts/jaimata/jaimata.html
+79 | Renfra Energy India Limited | INE1LPG01028 | scripts/renfraenergy/renfraenergy.html
+80 | Yogiji Digi Limited | INE0SRQ01020 | scripts/yogijidigi/yogijidigi.html
+81 | Core Energy Systems Limited | INE0H2L01014 | scripts/coreenergysystems/coreenergysystems.html
+82 | Jainam Broking Limited | INE0JY501027 | scripts/jainambroking/jainambroking.html
+83 | Cosmic PV Power Limited | INE13V701016 | scripts/cosmicpv/cosmicpv.html
+84 | Eiffil Water Infra Ltd | INE1GFM01019 | scripts/eiffilwater/eiffilwater.html
+85 | Proyuga Advanced Tech Ltd | INE495Y01014 | scripts/proyuga/proyuga.html
+86 | Soleos Energy Ltd | INE0VL901028 | scripts/soleos/soleos.html
+87 | Gamma Rotors Limited | INE1VD201014 | scripts/gammarotors/gammarotors.html
+88 | ESL Steel Limited | INE481K01021 | scripts/eslsteel/eslsteel.html
+89 | Hindustan Engineering and Industries Ltd | INE665C01026 | scripts/hindustanengineering/hindustanengineering.html
+90 | Bharat Nidhi Limited | INE286F01016 | scripts/bharatnidhi/bharatnidhi.html
+91 | Yotta Data Services Private Limited | INE1ZSB01015 | scripts/yottadataservices/yottadataservices.html
+92 | Krasny Defence Technologies Limited | INE0J8D01024 | scripts/krasnydefence/krasnydefence.html
+93 | Bharat Hotels Limited (The LaLiT) | INE466A01015 | scripts/bharathotels/bharathotels.html
+94 | Veremax Technologie Services Limited | INE1K1L01010 | scripts/veremaxtechnologies/veremaxtechnologies.html
+95 | Instaworld Foods Limited | INE0XMR01011 | scripts/instaworldfoods/instaworldfoods.html
+96 | Vivriti Next Limited | IN90OUB01015 | scripts/vivritinext/vivritinext.html
+97 | Sun Drops Energia Limited | INE0H1U01025 | scripts/sundropsenergia/sundropsenergia.html
+98 | Maverick Simulation Solutions Limited | INE1BEQ01014 | scripts/mavericksimulation/mavericksimulation.html
+99 | Kusum Industrial Gases Limited | INE493C01015 | scripts/kusumindustrialgases/kusumindustrialgases.html
+100 | PayMate India Limited | INE08J501021 | scripts/paymateindia/paymateindia.html
+101 | Ticker Limited | INE0JS401010 | scripts/tickerlimited/tickerlimited.html
