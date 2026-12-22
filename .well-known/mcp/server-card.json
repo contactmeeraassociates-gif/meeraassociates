@@ -1,0 +1,56 @@
+{
+  "serverInfo": {
+    "name": "Meera Associates",
+    "version": "1.0.0",
+    "description": "Institutional-grade Pre-IPO & Unlisted Equities directory, corporate specifications, and investor advisory desk."
+  },
+  "protocolVersion": "2025-06-18",
+  "endpoint": "https://www.meeraassociates.com/llms.txt",
+  "homepage": "https://www.meeraassociates.com/",
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    },
+    "resources": {
+      "subscribe": false,
+      "listChanged": false
+    }
+  },
+  "tools": [
+    {
+      "name": "search_unlisted_shares",
+      "description": "Search Meera Associates unlisted and pre-IPO shares directory by company name, ISIN, or sector.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Company name, ISIN code, or sector keyword."
+          }
+        },
+        "required": ["query"]
+      }
+    },
+    {
+      "name": "request_allocation_quote",
+      "description": "Submit an inquiry to receive indicative price spreads and off-market NSDL/CDSL Demat settlement timelines.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string", "description": "Investor full name" },
+          "phone": { "type": "string", "description": "Investor phone or WhatsApp number" },
+          "company": { "type": "string", "description": "Target company name or ISIN" }
+        },
+        "required": ["name", "phone"]
+      }
+    },
+    {
+      "name": "get_advisory_contact",
+      "description": "Retrieve Meera Associates official investor desk phone numbers, WhatsApp link, email, and Pune office address.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    }
+  ]
+}

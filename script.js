@@ -1145,9 +1145,87 @@ document.addEventListener('DOMContentLoaded', () => {
         window.addEventListener('resize', run);
     }
 
+    function initWebMcpTools() {
+        if (typeof navigator === 'undefined' || !navigator.modelContext || typeof navigator.modelContext.registerTool !== 'function') {
+            return;
+        }
+        try {
+            navigator.modelContext.registerTool({
+                name: 'search_unlisted_shares',
+                description: 'Search Meera Associates unlisted and pre-IPO shares directory by company name or ISIN.',
+                inputSchema: {
+                    type: 'object',
+                    properties: {
+                        query: { type: 'string', description: 'Company name or ISIN code to search.' }
+                    },
+                    required: ['query']
+                },
+                execute: async ({ query }) => {
+                    const q = String(query || '').trim();
+                    const searchUrl = 'https://www.meeraassociates.com/unlisted-shares.html' + (q ? ('?q=' + encodeURIComponent(q)) : '');
+                    return {
+                        content: [{
+                            type: 'text',
+                            text: JSON.stringify({ query: q, directoryUrl: searchUrl, note: 'Open directoryUrl to view matching unlisted shares, ISINs, and scrip profiles.' })
+                        }]
+                    };
+                }
+            });
+
+            navigator.modelContext.registerTool({
+                name: 'get_advisory_contact',
+                description: 'Get Meera Associates official investor desk phone numbers, WhatsApp, email, and Pune office address.',
+                inputSchema: { type: 'object', properties: {} },
+                execute: async () => ({
+                    content: [{
+                        type: 'text',
+                        text: JSON.stringify({
+                            name: 'Meera Associates',
+                            phones: ['+91 89833 88881', '+91 88884 15222', '+91 84460 06200'],
+                            whatsapp: 'https://wa.me/918983388881',
+                            email: 'contact.meeraassociates@gmail.com',
+                            address: 'Dashmesh Square, A Wing, 2nd Floor, Kalewadi, Pune - 411017, Maharashtra, India',
+                            website: 'https://www.meeraassociates.com/'
+                        })
+                    }]
+                })
+            });
+
+            navigator.modelContext.registerTool({
+                name: 'request_allocation_quote',
+                description: 'Prepare an off-market unlisted share allocation inquiry for Meera Associates.',
+                inputSchema: {
+                    type: 'object',
+                    properties: {
+                        company: { type: 'string', description: 'Target company name or ISIN' },
+                        name: { type: 'string', description: 'Investor name' },
+                        phone: { type: 'string', description: 'Investor phone number' }
+                    },
+                    required: ['company']
+                },
+                execute: async ({ company, name, phone }) => {
+                    const text = `Hello Meera Associates, I am interested in buying or selling ${company || 'unlisted shares'}.${name ? ' Name: ' + name + '.' : ''}${phone ? ' Phone: ' + phone + '.' : ''}`;
+                    return {
+                        content: [{
+                            type: 'text',
+                            text: JSON.stringify({
+                                status: 'ready',
+                                whatsappUrl: 'https://wa.me/918983388881?text=' + encodeURIComponent(text),
+                                contactPage: 'https://www.meeraassociates.com/contact.html'
+                            })
+                        }]
+                    };
+                }
+            });
+        } catch (err) {
+            // Ignore if WebMCP registration is blocked or already registered
+        }
+    }
+
     initScreenBullIntro();
     initGlobalFaq();
     initStandardFaqAccordion();
     initRecommendationTableBalance();
+    initWebMcpTools();
 
 });

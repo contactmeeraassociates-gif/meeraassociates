@@ -4,6 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Meera Associates | Institutional-Grade Pre-IPO & Unlisted Equities</title>
+    <meta name="description" content="Meera Associates (est. 1985) facilitates institutional-grade Pre-IPO and unlisted equity transactions, physical share dematerialization, IEPF recovery, and wealth advisory via compliant NSDL/CDSL off-market transfers.">
+    <link rel="canonical" href="https://www.meeraassociates.com/">
+    <link rel="alternate" type="text/markdown" href="https://www.meeraassociates.com/index.md">
+    <link rel="alternate" type="text/plain" href="https://www.meeraassociates.com/llms.txt" title="LLMs.txt">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Meera Associates | Institutional-Grade Pre-IPO &amp; Unlisted Equities">
+    <meta property="og:description" content="Four decades of financial advisory and private equity facilitation since 1985. Compliant off-market NSDL/CDSL settlement for Pre-IPO and unlisted shares.">
+    <meta property="og:url" content="https://www.meeraassociates.com/">
+    <meta property="og:site_name" content="Meera Associates">
+    <meta property="og:image" content="https://www.meeraassociates.com/assets/meera_associates_logo.png">
     <!-- Google Fonts: Plus Jakarta Sans for high-weight modern typography -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -11,6 +21,80 @@
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="chatbot.css">
     <link rel="icon" type="image/png" href="assets/meera_associates_logo.png">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": ["FinancialService", "LocalBusiness", "Organization"],
+          "@id": "https://www.meeraassociates.com/#organization",
+          "name": "Meera Associates",
+          "url": "https://www.meeraassociates.com/",
+          "logo": "https://www.meeraassociates.com/assets/meera_associates_logo.png",
+          "image": "https://www.meeraassociates.com/assets/meera_associates_logo.png",
+          "description": "Four decades of financial advisory and private equity leadership since 1985, facilitating compliant off-market NSDL/CDSL transfers for Pre-IPO & unlisted shares, physical share dematerialization, IEPF recovery, and wealth management.",
+          "foundingDate": "1985",
+          "telephone": "+91-89833-88881",
+          "email": "contact.meeraassociates@gmail.com",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Dashmesh Square, A Wing, 2nd Floor, Kalewadi",
+            "addressLocality": "Pune",
+            "addressRegion": "Maharashtra",
+            "postalCode": "411017",
+            "addressCountry": "IN"
+          },
+          "contactPoint": [
+            {
+              "@type": "ContactPoint",
+              "telephone": "+91-89833-88881",
+              "contactType": "customer service",
+              "availableLanguage": ["English", "Hindi", "Marathi"]
+            },
+            {
+              "@type": "ContactPoint",
+              "telephone": "+91-84460-06200",
+              "contactType": "customer support"
+            }
+          ],
+          "sameAs": [
+            "https://www.instagram.com/meeraassociates_mpspl/",
+            "https://www.youtube.com/@MeeraAssociates-j2z",
+            "https://www.facebook.com/meeraassociates/",
+            "https://www.linkedin.com/in/meera-associates/"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.meeraassociates.com/#website",
+          "url": "https://www.meeraassociates.com/",
+          "name": "Meera Associates",
+          "publisher": {
+            "@id": "https://www.meeraassociates.com/#organization"
+          },
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://www.meeraassociates.com/unlisted-shares.html?q={search_term_string}",
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "Service",
+          "name": "Buy & Sell Pre-IPO & Unlisted Shares",
+          "provider": { "@id": "https://www.meeraassociates.com/#organization" },
+          "areaServed": "IN",
+          "serviceType": "Private Equity & Unlisted Share Facilitation"
+        },
+        {
+          "@type": "Service",
+          "name": "Dematerialization of Physical Shares & IEPF Recovery",
+          "provider": { "@id": "https://www.meeraassociates.com/#organization" },
+          "areaServed": "IN",
+          "serviceType": "Depository & Share Recovery Services"
+        }
+      ]
+    }
+    </script>
 </head>
 <body class="home-page">
     <!-- Shiny Sky Blue Light Follower -->
@@ -1491,6 +1575,8 @@
             <div class="container footer-bottom-container">
                 <p class="copyright-text">&copy; 2026 Meera Associates. All Rights Reserved. Spearheaded by JasbirSingh Dhawda.</p>
                 <div class="footer-bottom-links">
+                    <a href="terms.html" class="f-bottom-link">Terms &amp; Conditions</a>
+                    <span class="f-sep">&bull;</span>
                     <a href="contact.html" class="f-bottom-link">Privacy &amp; Compliance</a>
                     <span class="f-sep">&bull;</span>
                     <a href="contact.html" class="f-bottom-link">Investor Helpdesk</a>
@@ -1545,7 +1631,7 @@
                 <h3 id="modal-company-title">Enquire Allocation</h3>
             </div>
             <p>Our senior private equity managers will confirm current price spreads and Demat settlement timelines within 30 minutes.</p>
-            <form id="modal-form">
+            <form id="modal-form" toolname="request_allocation_quote" tooldescription="Request indicative price spread and off-market NSDL/CDSL Demat settlement quote for unlisted shares.">
                 <div class="form-group">
                     <label>Your Name</label>
                     <input type="text" required>

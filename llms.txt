@@ -1,0 +1,27 @@
+# Meera Associates
+
+> Institutional-grade Pre-IPO & Unlisted Equities, Dematerialization of Physical Shares, IEPF Recovery, and Wealth Advisory in India since 1985.
+
+Meera Associates (spearheaded by JasbirSingh Dhawda) facilitates compliant off-market NSDL and CDSL depository transfers between consenting parties for unlisted and pre-IPO shares, alongside physical share dematerialization, IEPF recovery, IPO facilitation, mutual funds, bonds, and insurance advisory.
+
+- Domain: https://www.meeraassociates.com
+- Head Office: Dashmesh Square, A Wing, 2nd Floor, Kalewadi, Pune - 411017, Maharashtra, India
+- Phone: +91 89833 88881 | +91 88884 15222 | +91 84460 06200
+- Email: contact.meeraassociates@gmail.com
+
+## Key Pages
+- [Home](https://www.meeraassociates.com/): Overview of Meera Associates, core services, and unlisted market leadership.
+- [Homepage (Markdown)](https://www.meeraassociates.com/index.md): Token-efficient Markdown representation of the homepage.
+- [About Us](https://www.meeraassociates.com/about.html): Four-decade track record since 1985 and leadership profile.
+- [Services](https://www.meeraassociates.com/services.html): Pre-IPO & Unlisted Shares, Dematerialization, IEPF Recovery, IPO Facilitation, Mutual Funds, Bonds, and Insurance.
+- [Unlisted Shares Directory](https://www.meeraassociates.com/unlisted-shares.html): Searchable directory of 101+ unlisted companies with ISINs and dedicated scrip profile pages.
+- [Upcoming IPOs](https://www.meeraassociates.com/upcoming-ipos.html): Tracker of upcoming Indian mainboard and SME IPOs.
+- [Resources](https://www.meeraassociates.com/resources.html): Investor education hub (blogs, news, and videos).
+- [NSDL Transfer Guide](https://www.meeraassociates.com/nsdl-ideas-guide.html): Step-by-step off-market transfer guide via NSDL SPEED-e / IDeAS.
+- [CDSL Transfer Guide](https://www.meeraassociates.com/cdsl-easiest-guide.html): Step-by-step off-market transfer guide via CDSL Easiest.
+- [Contact Us](https://www.meeraassociates.com/contact.html): Direct investor desk and inquiry channels.
+- [Terms & Conditions](https://www.meeraassociates.com/terms.html): Terms of use, regulatory disclaimers, and SEBI compliance notice.
+
+## Agent & Discovery Endpoints
+- [MCP Server Card](https://www.meeraassociates.com/.well-known/mcp/server-card.json): SEP-1649 machine-readable server metadata.
+- [Sitemap](https://www.meeraassociates.com/sitemap.xml): Full XML sitemap of pages and company profiles.

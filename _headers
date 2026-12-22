@@ -1,0 +1,18 @@
+/
+  Link: <https://www.meeraassociates.com/llms.txt>; rel="alternate"; type="text/plain"
+  Link: <https://www.meeraassociates.com/index.md>; rel="alternate"; type="text/markdown"
+  Link: <https://www.meeraassociates.com/.well-known/mcp/server-card.json>; rel="service-desc"; type="application/json"
+  Vary: Accept
+
+/index.html
+  Link: <https://www.meeraassociates.com/llms.txt>; rel="alternate"; type="text/plain"
+  Link: <https://www.meeraassociates.com/index.md>; rel="alternate"; type="text/markdown"
+  Link: <https://www.meeraassociates.com/.well-known/mcp/server-card.json>; rel="service-desc"; type="application/json"
+  Vary: Accept
+
+/index.md
+  Content-Type: text/markdown; charset=utf-8
+
+/.well-known/mcp/server-card.json
+  Content-Type: application/json; charset=utf-8
+  Access-Control-Allow-Origin: *

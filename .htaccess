@@ -1,0 +1,23 @@
+RewriteEngine On
+
+# Serve Markdown when agents send Accept: text/markdown
+RewriteCond %{HTTP:Accept} text/markdown [NC]
+RewriteRule ^$ index.md [L,T=text/markdown;charset=utf-8]
+
+RewriteCond %{HTTP:Accept} text/markdown [NC]
+RewriteRule ^index\.html$ index.md [L,T=text/markdown;charset=utf-8]
+
+<IfModule mod_headers.c>
+    Header always append Vary "Accept"
+
+    <FilesMatch "^(index\.html|)$">
+        Header add Link "<https://www.meeraassociates.com/llms.txt>; rel=\"alternate\"; type=\"text/plain\""
+        Header add Link "<https://www.meeraassociates.com/index.md>; rel=\"alternate\"; type=\"text/markdown\""
+        Header add Link "<https://www.meeraassociates.com/.well-known/mcp/server-card.json>; rel=\"service-desc\"; type=\"application/json\""
+    </FilesMatch>
+
+    <Files "server-card.json">
+        Header set Content-Type "application/json; charset=utf-8"
+        Header set Access-Control-Allow-Origin "*"
+    </Files>
+</IfModule>
