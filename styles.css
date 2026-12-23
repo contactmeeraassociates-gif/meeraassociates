@@ -20,8 +20,8 @@
     --border-glow: rgba(2, 132, 199, 0.28);
     
     /* Sky Blue Accent System - Deepened Royal/Sapphire Blue for optimal legibility */
-    --sky-blue: #0284c7;
-    --sky-blue-bright: #0284c7;
+    --sky-blue: #0369a1;
+    --sky-blue-bright: #0369a1;
     --sky-blue-glow: rgba(2, 132, 199, 0.12);
     
     /* Text Colors - Black & Deep Dark Slate Tones */
@@ -2163,6 +2163,7 @@ table[class*="-table"] tr:hover {
     text-align: center;
 }
 
+.gallery-caption h3,
 .gallery-caption h4 {
     font-size: 0.96rem;
     font-weight: 800;
@@ -2287,6 +2288,7 @@ table[class*="-table"] tr:hover {
     flex-shrink: 0;
 }
 
+.review-author h3,
 .review-author h4 {
     font-size: 0.95rem;
     font-weight: 800;
@@ -2673,6 +2675,7 @@ table[class*="-table"] tr:hover {
     gap: 10px;
 }
 
+.footer-links h3,
 .footer-links h4 {
     font-size: 0.95rem;
     font-weight: 800;
@@ -2684,6 +2687,7 @@ table[class*="-table"] tr:hover {
     padding-bottom: 8px;
 }
 
+.footer-links h3::after,
 .footer-links h4::after {
     content: '';
     position: absolute;
