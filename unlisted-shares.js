@@ -1,4 +1,4 @@
-﻿/**
+/**
  * MEERA ASSOCIATES - UNLISTED SHARES DIRECTORY
  * Official Directory Sequence (#1 to #99)
  * Source: Official Meera Associates Directory
@@ -1529,13 +1529,16 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
         // Render Cards
-        gridContainer.innerHTML = filtered.map(comp => `
+        gridContainer.innerHTML = filtered.map(comp => {
+            const profileUrl = companyScriptPages[comp.id] || isinToScriptPage[(comp.isin || '').trim().toUpperCase()] || '';
+            const titleHtml = profileUrl ? `<a href="${profileUrl}" style="color: inherit; text-decoration: none;">${comp.name}</a>` : comp.name;
+            return `
             <div class="company-card" data-id="${comp.id}">
                 <div class="card-logo-container">
                     ${window.CompanyLogo ? window.CompanyLogo.renderHtml({ isin: comp.isin, id: comp.id, name: comp.name, variant: 'card', alt: comp.name + ' Official Logo' }) : `<img src="${comp.logo}" alt="${comp.name} Official Logo" class="company-logo-img company-logo-img--card" loading="lazy" decoding="async">`}
                 </div>
                 <div class="card-body">
-                    <h3 class="company-card-name" title="${comp.name}">${comp.name}</h3>
+                    <h3 class="company-card-name" title="${comp.name}">${titleHtml}</h3>
                     <div class="card-meta-row">
                         <span class="card-isin-pill" title="ISIN Code"><span class="meta-label">ISIN:</span> ${comp.isin}</span>
                     </div>
@@ -1544,7 +1547,8 @@ document.addEventListener('DOMContentLoaded', () => {
                     <button type="button" class="btn-card-details" data-id="${comp.id}">VIEW DETAILS</button>
                 </div>
             </div>
-        `).join('');
+        `;
+        }).join('');
 
         // Attach listeners
         attachCardListeners();
