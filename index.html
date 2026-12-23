@@ -30,13 +30,13 @@
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": ["FinancialService", "LocalBusiness", "Organization"],
+          "@type": ["Organization", "LocalBusiness"],
           "@id": "https://www.meeraassociates.com/#organization",
           "name": "Meera Associates",
           "url": "https://www.meeraassociates.com/",
           "logo": "https://www.meeraassociates.com/assets/meera_associates_logo.png",
           "image": "https://www.meeraassociates.com/assets/meera_associates_logo.png",
-          "description": "Four decades of financial advisory and private equity leadership since 1985, facilitating compliant off-market NSDL/CDSL transfers for Pre-IPO & unlisted shares, physical share dematerialization, IEPF recovery, and wealth management.",
+          "description": "Established in 1985, Meera Associates facilitates buying and selling of unlisted and pre-IPO shares in India through offline off-market NSDL and CDSL transactions, alongside physical share dematerialisation and IEPF recovery assistance.",
           "foundingDate": "1985",
           "telephone": "+91-89833-88881",
           "email": "contact.meeraassociates@gmail.com",
@@ -84,17 +84,24 @@
         },
         {
           "@type": "Service",
-          "name": "Buy & Sell Pre-IPO & Unlisted Shares",
+          "name": "Buy & Sell Pre-IPO and Unlisted Shares",
           "provider": { "@id": "https://www.meeraassociates.com/#organization" },
           "areaServed": "IN",
-          "serviceType": "Private Equity & Unlisted Share Facilitation"
+          "serviceType": "Off-Market Unlisted Share Transactions"
         },
         {
           "@type": "Service",
-          "name": "Dematerialization of Physical Shares & IEPF Recovery",
+          "name": "Physical Share Dematerialisation",
           "provider": { "@id": "https://www.meeraassociates.com/#organization" },
           "areaServed": "IN",
-          "serviceType": "Depository & Share Recovery Services"
+          "serviceType": "Physical Share Dematerialisation"
+        },
+        {
+          "@type": "Service",
+          "name": "IEPF Recovery Assistance",
+          "provider": { "@id": "https://www.meeraassociates.com/#organization" },
+          "areaServed": "IN",
+          "serviceType": "IEPF Share Recovery Assistance"
         }
       ]
     }
@@ -111,7 +118,7 @@
     <header class="navbar" id="main-header">
         <div class="nav-container">
             <a href="index.html" class="logo" aria-label="Meera Associates">
-                <img src="assets/meera_associates_logo.png" alt="Meera Associates" class="site-logo-img">
+                <img src="assets/meera_associates_logo.png" alt="Meera Associates Logo" class="site-logo-img">
             </a>
             
             <nav class="nav-menu" id="nav-menu">
@@ -231,12 +238,10 @@
                             <span class="gradient-text">Unlisted Share Transactions</span>
                         </h1>
                         <div class="hero-title-bull-wrap" aria-hidden="true">
-                            <img src="assets/bull_transparent.png" alt="Meera Associates Market Bull" class="hero-bull-img">
+                            <img src="assets/bull_transparent.png" alt="" class="hero-bull-img">
                         </div>
                     </div>
-                    <p class="hero-subtitle" style="margin-bottom: 0;">
-                        Secure early allocations in high-growth enterprises and category leaders. Meera Associates provides private investors and HNIs with direct, transparent access to institutional-grade pre-IPO and unlisted equities.
-                    </p>
+                    <p class="hero-subtitle" style="margin-bottom: 0;">Meera Associates facilitates buying and selling of <a href="unlisted-shares.html" style="color: inherit; text-decoration: underline; text-underline-offset: 3px;">unlisted shares in India</a> and <a href="upcoming-ipos.html" style="color: inherit; text-decoration: underline; text-underline-offset: 3px;">pre-IPO shares</a> through transparent, compliant off-market NSDL and CDSL Demat transfers.</p>
                 </div>
 
                 <!-- Realistic 3D Laptop Display Running Meera Unlisted Market Terminal with Moving Blocks -->
@@ -1041,7 +1046,7 @@
                     <!-- Gallery Item 1 -->
                     <div class="gallery-card">
                         <div class="gallery-img-wrapper">
-                            <img src="assets/gallery_1.jpg" alt="Strategic Leadership & Executive">
+                            <img src="assets/gallery_1.jpg" alt="Strategic Leadership & Executive" loading="lazy" decoding="async">
                         </div>
                         <div class="gallery-caption">
                             <h4>Mr. Gobind Singh Dhawda</h4>
@@ -1052,7 +1057,7 @@
                     <!-- Gallery Item 2 -->
                     <div class="gallery-card">
                         <div class="gallery-img-wrapper">
-                            <img src="assets/gallery_2.jpg" alt="JasbirSingh Dhawda - Founder & Strategic Leader">
+                            <img src="assets/gallery_2.jpg" alt="JasbirSingh Dhawda - Founder & Strategic Leader" loading="lazy" decoding="async">
                         </div>
                         <div class="gallery-caption">
                             <h4>Mr. Jasbir Singh Dhawda</h4>
@@ -1063,7 +1068,7 @@
                     <!-- Gallery Item 3 -->
                     <div class="gallery-card">
                         <div class="gallery-img-wrapper">
-                            <img src="assets/gallery_3.jpg" alt="Meera Associates Executive Lounge & Team">
+                            <img src="assets/gallery_3.jpg" alt="Meera Associates Executive Lounge & Team" loading="lazy" decoding="async">
                         </div>
                         <div class="gallery-caption">
                             <h4>Corporate Team</h4>
@@ -1074,7 +1079,7 @@
                     <!-- Gallery Item 4 -->
                     <div class="gallery-card">
                         <div class="gallery-img-wrapper">
-                            <img src="assets/gallery_4.jpg" alt="Operations & Research Desk">
+                            <img src="assets/gallery_4.jpg" alt="Operations & Research Desk" loading="lazy" decoding="async">
                         </div>
                         <div class="gallery-caption">
                             <h4>Operations & Research</h4>
@@ -1085,7 +1090,7 @@
                     <!-- Gallery Item 5 -->
                     <div class="gallery-card">
                         <div class="gallery-img-wrapper">
-                            <img src="assets/gallery_5.jpg" alt="HNWI Advisory Conference Room">
+                            <img src="assets/gallery_5.jpg" alt="HNWI Advisory Conference Room" loading="lazy" decoding="async">
                         </div>
                         <div class="gallery-caption">
                             <h4>Client Conference</h4>
@@ -1096,7 +1101,7 @@
                     <!-- Gallery Item 6 -->
                     <div class="gallery-card">
                         <div class="gallery-img-wrapper">
-                            <img src="assets/gallery_6.jpg" alt="Meera Associates Corporate Reception">
+                            <img src="assets/gallery_6.jpg" alt="Meera Associates Corporate Reception" loading="lazy" decoding="async">
                         </div>
                         <div class="gallery-caption">
                             <h4>Corporate Reception</h4>
@@ -1374,7 +1379,7 @@
                     <div class="contact-text">
                         <div class="badge">Direct Strategic Advisory</div>
                         <h2>Ready to Invest in India’s Next Market Leaders?</h2>
-                        <p>Speak directly with our senior advisory desk at Meera Associates. Receive verified valuation reports, off-market transaction procedures, and custom lot availability.</p>
+                        <p>Connect with our Pune desk to buy or sell <a href="unlisted-shares.html" style="color: #7dd3fc; font-weight: 600;">unlisted shares</a> and pre-IPO shares in Maharashtra, or explore our <a href="services.html" style="color: #7dd3fc; font-weight: 600;">dematerialisation and IEPF services</a> and <a href="blogs.html" style="color: #7dd3fc; font-weight: 600;">company insights</a>.</p>
                         
                         <div class="contact-info-list">
                             <div class="info-item">
@@ -1451,7 +1456,7 @@
             <!-- Col 1: Corporate Brand Identity -->
             <div class="footer-brand">
                 <a href="index.html" class="logo" aria-label="Meera Associates">
-                    <img src="assets/meera_associates_logo.png" alt="Meera Associates" class="site-logo-img">
+                    <img src="assets/meera_associates_logo.png" alt="Meera Associates Logo" class="site-logo-img">
                 </a>
                 <p class="footer-tagline">“Trust. Transparency. Long-Term Relationships.”</p>
                 <p class="footer-desc">
