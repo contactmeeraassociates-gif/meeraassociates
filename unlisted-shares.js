@@ -1528,9 +1528,15 @@ document.addEventListener('DOMContentLoaded', () => {
             if (noResultsMsg) noResultsMsg.style.display = 'none';
         }
 
+    function getSeoCompanyUrl(name) {
+        const s = String(name || '').toLowerCase().replace(/\([^)]*\)/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+        const slug = s.endsWith('unlisted-shares') ? s : (s + '-unlisted-shares');
+        return 'unlisted-shares/' + slug + '.html';
+    }
         // Render Cards
         gridContainer.innerHTML = filtered.map(comp => {
-            const profileUrl = companyScriptPages[comp.id] || isinToScriptPage[(comp.isin || '').trim().toUpperCase()] || '';
+            const seoUrl = getSeoCompanyUrl(comp.name);
+            const profileUrl = seoUrl || companyScriptPages[comp.id] || isinToScriptPage[(comp.isin || '').trim().toUpperCase()] || '';
             const titleHtml = profileUrl ? `<a href="${profileUrl}" style="color: inherit; text-decoration: none;">${comp.name}</a>` : comp.name;
             return `
             <div class="company-card" data-id="${comp.id}">
@@ -1544,7 +1550,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     </div>
                 </div>
                 <div class="card-actions">
-                    <button type="button" class="btn-card-details" data-id="${comp.id}">VIEW DETAILS</button>
+                    <a href="${seoUrl}" class="btn-card-details" style="display: inline-flex; align-items: center; justify-content: center; text-decoration: none;" data-id="${comp.id}">VIEW DETAILS</a>
                 </div>
             </div>
         `;
@@ -2083,7 +2089,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const cards = gridContainer.querySelectorAll('.company-card');
         cards.forEach(card => {
             card.addEventListener('click', (e) => {
-                if (e.target.classList.contains('btn-card-enquire')) return;
+                if (e.target.closest('.btn-card-enquire') || e.target.closest('.btn-card-details')) return;
                 const id = card.getAttribute('data-id');
                 if (companyScriptPages[id]) {
                     window.location.href = companyScriptPages[id];
@@ -2094,18 +2100,6 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         });
 
-        const detailBtns = gridContainer.querySelectorAll('.btn-card-details');
-        detailBtns.forEach(btn => {
-            btn.addEventListener('click', (e) => {
-                e.stopPropagation();
-                const id = btn.getAttribute('data-id');
-                if (companyScriptPages[id]) {
-                    window.location.href = companyScriptPages[id];
-                    return;
-                }
-                const comp = companiesData.find(c => c.id === id);
-                if (comp) openDetailModal(comp);
-            });
         });
 
         const enquireBtns = gridContainer.querySelectorAll('.btn-card-enquire');
