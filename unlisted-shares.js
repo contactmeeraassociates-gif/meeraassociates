@@ -2100,7 +2100,6 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         });
 
-        });
 
         const enquireBtns = gridContainer.querySelectorAll('.btn-card-enquire');
         enquireBtns.forEach(btn => {
