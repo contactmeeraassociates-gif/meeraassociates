@@ -1,12 +1,12 @@
-/**
+﻿/**
  * MEERA ASSOCIATES - UNLISTED SHARES DIRECTORY
- * Official Directory Sequence (#1 to #99)
+ * Official Directory Sequence (#1 to #209)
  * Source: Official Meera Associates Directory
  * Official Directory • All trades subject to confirmation
  */
 
 document.addEventListener('DOMContentLoaded', () => {
-    // 99 UNLISTED COMPANIES DATA IN EXACT OFFICIAL PRICE LIST SEQUENCE
+    // 209+ UNLISTED COMPANIES DATA IN EXACT OFFICIAL PRICE LIST SEQUENCE
     const companiesData = [
         {
             id: 'pxil',
@@ -1248,12 +1248,12 @@ document.addEventListener('DOMContentLoaded', () => {
             seqNo: 149,
             name: 'Vivriti Next Limited',
             shortName: 'Vivriti Next',
-            isin: 'IN90OUB01015',
+            isin: 'INE0OUB01017',
             category: 'Financial Services',
             industry: 'Institutional Debt & FinTech Platform',
             logo: 'assets/images/company-logos/vivriti-next-limited.jpg',
-            about: 'Meera Associates is a trusted facilitator for Vivriti Next Limited Unlisted Shares with ISIN IN90OUB01015. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: IN90OUB01015', 'FinTech & Debt Platform', 'Sector: Financial Services'],
+            about: 'Meera Associates is a trusted facilitator for Vivriti Next Limited Unlisted Shares with ISIN INE0OUB01017. Trades facilitated via compliant off-market depository transfer.',
+            highlights: ['ISIN: INE0OUB01017', 'FinTech & Debt Platform', 'Sector: Financial Services'],
             overview: 'Institutional allocation and private equity facilitation for Vivriti Next Limited, operating in Institutional Debt & FinTech Platform. All trades subject to confirmation.'
         },
         {
@@ -1476,7 +1476,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // State Variables
     let currentCategory = 'all';
     let currentSearchQuery = '';
-    let currentSortOrder = 'default'; // Preserves exact official Price List sequence (#1 to #99)
+    let currentSortOrder = 'default'; // Preserves exact official Price List sequence (#1 to #209)
     let tableSearchQuery = '';
 
     // Render Function

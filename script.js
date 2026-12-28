@@ -28,18 +28,15 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         document.body.classList.remove('disclaimer-open');
     } else if (disclaimerModal) {
-        // Clear legacy permanent localStorage flag so it doesn't block visits
-        try {
-            localStorage.removeItem('meera_disclaimer_accepted');
-        } catch (e) {}
-
+        const DISCLAIMER_STORAGE_KEY = 'meera_disclaimer_accepted';
         const DISCLAIMER_SESSION_KEY = 'meera_disclaimer_session_accepted';
 
         function checkDisclaimerStatus() {
-            // Check if visitor has already accepted the disclaimer in the current session
+            // Check if visitor has already accepted the disclaimer (persisted across repeat visits)
             let hasAccepted = false;
             try {
-                hasAccepted = sessionStorage.getItem(DISCLAIMER_SESSION_KEY) === 'true';
+                hasAccepted = localStorage.getItem(DISCLAIMER_STORAGE_KEY) === 'true' ||
+                              sessionStorage.getItem(DISCLAIMER_SESSION_KEY) === 'true';
             } catch (e) {
                 hasAccepted = false;
             }
@@ -49,7 +46,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 disclaimerModal.classList.add('active');
                 document.body.classList.add('disclaimer-open');
             } else {
-                // Already accepted in this session: do not show on page reloads or return visits
+                // Already accepted: do not block repeat visits or page reloads
                 disclaimerModal.classList.remove('active');
                 document.body.classList.remove('disclaimer-open');
             }
@@ -65,8 +62,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
             disclaimerSubmitBtn.addEventListener('click', () => {
                 if (disclaimerCheckbox.checked) {
-                    // Record in sessionStorage so it does NOT appear again on page reloads
+                    // Record in localStorage & sessionStorage so it does NOT block repeat visits
                     try {
+                        localStorage.setItem(DISCLAIMER_STORAGE_KEY, 'true');
                         sessionStorage.setItem(DISCLAIMER_SESSION_KEY, 'true');
                     } catch (e) {}
 
