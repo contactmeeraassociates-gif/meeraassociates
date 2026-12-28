@@ -1,5 +1,7 @@
 RewriteEngine On
 
+# 301 Redirects: Old /scripts/*.html company profiles -> /unlisted-shares/*.html
+RewriteRule ^scripts/(.+\.html)$ /unlisted-shares/$1 [R=301,L,NC]
 # Serve Markdown when agents send Accept: text/markdown
 RewriteCond %{HTTP:Accept} text/markdown [NC]
 RewriteRule ^$ index.md [L,T=text/markdown;charset=utf-8]

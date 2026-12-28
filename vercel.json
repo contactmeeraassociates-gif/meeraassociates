@@ -1,61 +1,1108 @@
 {
-  "rewrites": [
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": ".*text/markdown.*"
-        }
-      ],
-      "destination": "/index.md"
-    }
-  ],
-  "headers": [
-    {
-      "source": "/",
-      "headers": [
-        {
-          "key": "Link",
-          "value": "<https://www.meeraassociates.com/llms.txt>; rel=\"alternate\"; type=\"text/plain\", <https://www.meeraassociates.com/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://www.meeraassociates.com/.well-known/mcp/server-card.json>; rel=\"service-desc\"; type=\"application/json\""
-        },
-        {
-          "key": "Vary",
-          "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/index.md",
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
-        }
-      ]
-    },
-    {
-      "source": "/.well-known/mcp/server-card.json",
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "application/json; charset=utf-8"
-        },
-        {
-          "key": "Access-Control-Allow-Origin",
-          "value": "*"
-        }
-      ]
-    },
-    {
-      "source": "/(.*\\.(css|js|png|jpg|jpeg|webp|svg|ico))",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=604800, stale-while-revalidate=86400"
-        }
-      ]
-    }
-  ]
+    "redirects":  [
+                      {
+                          "source":  "/scripts/63sats/63sats.html",
+                          "destination":  "/unlisted-shares/63sats/63sats.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/abcorp/abcorp.html",
+                          "destination":  "/unlisted-shares/abcorp/abcorp.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/absoluteprojectsindia/absoluteprojectsindia.html",
+                          "destination":  "/unlisted-shares/absoluteprojectsindia/absoluteprojectsindia.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/adiancetechnologies/adiancetechnologies.html",
+                          "destination":  "/unlisted-shares/adiancetechnologies/adiancetechnologies.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/airlifegases/airlifegases.html",
+                          "destination":  "/unlisted-shares/airlifegases/airlifegases.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/aitmcventures/aitmcventures.html",
+                          "destination":  "/unlisted-shares/aitmcventures/aitmcventures.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/alternicq/alternicq.html",
+                          "destination":  "/unlisted-shares/alternicq/alternicq.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/amolminechem/amolminechem.html",
+                          "destination":  "/unlisted-shares/amolminechem/amolminechem.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/anugrahavalve/anugrahavalve.html",
+                          "destination":  "/unlisted-shares/anugrahavalve/anugrahavalve.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/apiholdings/apiholdings.html",
+                          "destination":  "/unlisted-shares/apiholdings/apiholdings.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/aplmetals/aplmetals.html",
+                          "destination":  "/unlisted-shares/aplmetals/aplmetals.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/apollofashioninternational/apollofashioninternational.html",
+                          "destination":  "/unlisted-shares/apollofashioninternational/apollofashioninternational.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/apollogreen/apollogreen.html",
+                          "destination":  "/unlisted-shares/apollogreen/apollogreen.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/askinvestment/askinvestment.html",
+                          "destination":  "/unlisted-shares/askinvestment/askinvestment.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/assamcarbon/assamcarbon.html",
+                          "destination":  "/unlisted-shares/assamcarbon/assamcarbon.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/aucklandinternational/aucklandinternational.html",
+                          "destination":  "/unlisted-shares/aucklandinternational/aucklandinternational.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/avthomas/avthomas.html",
+                          "destination":  "/unlisted-shares/avthomas/avthomas.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/axlesindia/axlesindia.html",
+                          "destination":  "/unlisted-shares/axlesindia/axlesindia.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/bagrrysindia/bagrrysindia.html",
+                          "destination":  "/unlisted-shares/bagrrysindia/bagrrysindia.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/berarfinance/berarfinance.html",
+                          "destination":  "/unlisted-shares/berarfinance/berarfinance.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/bharathotels/bharathotels.html",
+                          "destination":  "/unlisted-shares/bharathotels/bharathotels.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/bharatnidhi/bharatnidhi.html",
+                          "destination":  "/unlisted-shares/bharatnidhi/bharatnidhi.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/bigbasket/bigbasket.html",
+                          "destination":  "/unlisted-shares/bigbasket/bigbasket.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/bira91/bira91.html",
+                          "destination":  "/unlisted-shares/bira91/bira91.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/blsx/blsx.html",
+                          "destination":  "/unlisted-shares/blsx/blsx.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/boat/boat.html",
+                          "destination":  "/unlisted-shares/boat/boat.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/bootesimpextech/bootesimpextech.html",
+                          "destination":  "/unlisted-shares/bootesimpextech/bootesimpextech.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/boschchassissystems/boschchassissystems.html",
+                          "destination":  "/unlisted-shares/boschchassissystems/boschchassissystems.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/bvgindia/bvgindia.html",
+                          "destination":  "/unlisted-shares/bvgindia/bvgindia.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/calcuttastockexchange/calcuttastockexchange.html",
+                          "destination":  "/unlisted-shares/calcuttastockexchange/calcuttastockexchange.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/camaccommercial/camaccommercial.html",
+                          "destination":  "/unlisted-shares/camaccommercial/camaccommercial.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/capgemini/capgemini.html",
+                          "destination":  "/unlisted-shares/capgemini/capgemini.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/carehealth/carehealth.html",
+                          "destination":  "/unlisted-shares/carehealth/carehealth.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/carrier/carrier.html",
+                          "destination":  "/unlisted-shares/carrier/carrier.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/cial/cial.html",
+                          "destination":  "/unlisted-shares/cial/cial.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/clapsoiltech/clapsoiltech.html",
+                          "destination":  "/unlisted-shares/clapsoiltech/clapsoiltech.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/coastalroadways/coastalroadways.html",
+                          "destination":  "/unlisted-shares/coastalroadways/coastalroadways.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/coreenergysystems/coreenergysystems.html",
+                          "destination":  "/unlisted-shares/coreenergysystems/coreenergysystems.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/cosmicpv/cosmicpv.html",
+                          "destination":  "/unlisted-shares/cosmicpv/cosmicpv.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/credoadvancedchemicals/credoadvancedchemicals.html",
+                          "destination":  "/unlisted-shares/credoadvancedchemicals/credoadvancedchemicals.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/cremicafoodindustries/cremicafoodindustries.html",
+                          "destination":  "/unlisted-shares/cremicafoodindustries/cremicafoodindustries.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/cselectric/cselectric.html",
+                          "destination":  "/unlisted-shares/cselectric/cselectric.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/csk/csk.html",
+                          "destination":  "/unlisted-shares/csk/csk.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/ctrmanufacturing/ctrmanufacturing.html",
+                          "destination":  "/unlisted-shares/ctrmanufacturing/ctrmanufacturing.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/dalmiabharatrefractories/dalmiabharatrefractories.html",
+                          "destination":  "/unlisted-shares/dalmiabharatrefractories/dalmiabharatrefractories.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/deltagalaxyengineering/deltagalaxyengineering.html",
+                          "destination":  "/unlisted-shares/deltagalaxyengineering/deltagalaxyengineering.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/deysmedical/deysmedical.html",
+                          "destination":  "/unlisted-shares/deysmedical/deysmedical.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/digvijayfinlease/digvijayfinlease.html",
+                          "destination":  "/unlisted-shares/digvijayfinlease/digvijayfinlease.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/downtownhospital/downtownhospital.html",
+                          "destination":  "/unlisted-shares/downtownhospital/downtownhospital.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/easterninvestments/easterninvestments.html",
+                          "destination":  "/unlisted-shares/easterninvestments/easterninvestments.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/eastindiapharmaceutical/eastindiapharmaceutical.html",
+                          "destination":  "/unlisted-shares/eastindiapharmaceutical/eastindiapharmaceutical.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/ecosurepulpmolding/ecosurepulpmolding.html",
+                          "destination":  "/unlisted-shares/ecosurepulpmolding/ecosurepulpmolding.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/eiffilwater/eiffilwater.html",
+                          "destination":  "/unlisted-shares/eiffilwater/eiffilwater.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/elcidinvestments/elcidinvestments.html",
+                          "destination":  "/unlisted-shares/elcidinvestments/elcidinvestments.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/elofic/elofic.html",
+                          "destination":  "/unlisted-shares/elofic/elofic.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/empirespices/empirespices.html",
+                          "destination":  "/unlisted-shares/empirespices/empirespices.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/englishindianclays/englishindianclays.html",
+                          "destination":  "/unlisted-shares/englishindianclays/englishindianclays.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/eslsteel/eslsteel.html",
+                          "destination":  "/unlisted-shares/eslsteel/eslsteel.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/etravtech/etravtech.html",
+                          "destination":  "/unlisted-shares/etravtech/etravtech.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/finopaytech/finopaytech.html",
+                          "destination":  "/unlisted-shares/finopaytech/finopaytech.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/flipkartindia/flipkartindia.html",
+                          "destination":  "/unlisted-shares/flipkartindia/flipkartindia.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/frickindia/frickindia.html",
+                          "destination":  "/unlisted-shares/frickindia/frickindia.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/furlenco/furlenco.html",
+                          "destination":  "/unlisted-shares/furlenco/furlenco.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/galaxeyespace/galaxeyespace.html",
+                          "destination":  "/unlisted-shares/galaxeyespace/galaxeyespace.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/gammarotors/gammarotors.html",
+                          "destination":  "/unlisted-shares/gammarotors/gammarotors.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/garudaaerospace/garudaaerospace.html",
+                          "destination":  "/unlisted-shares/garudaaerospace/garudaaerospace.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/gfclev/gfclev.html",
+                          "destination":  "/unlisted-shares/gfclev/gfclev.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/gh2solar/gh2solar.html",
+                          "destination":  "/unlisted-shares/gh2solar/gh2solar.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/gkndrivelineindia/gkndrivelineindia.html",
+                          "destination":  "/unlisted-shares/gkndrivelineindia/gkndrivelineindia.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/goashipyard/goashipyard.html",
+                          "destination":  "/unlisted-shares/goashipyard/goashipyard.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/goldisolar/goldisolar.html",
+                          "destination":  "/unlisted-shares/goldisolar/goldisolar.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/goodluckdefence/goodluckdefence.html",
+                          "destination":  "/unlisted-shares/goodluckdefence/goodluckdefence.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/goodluckgreen/goodluckgreen.html",
+                          "destination":  "/unlisted-shares/goodluckgreen/goodluckgreen.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/greenzoenergy/greenzoenergy.html",
+                          "destination":  "/unlisted-shares/greenzoenergy/greenzoenergy.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/gynofemhealthcare/gynofemhealthcare.html",
+                          "destination":  "/unlisted-shares/gynofemhealthcare/gynofemhealthcare.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/hdfcsecurities/hdfcsecurities.html",
+                          "destination":  "/unlisted-shares/hdfcsecurities/hdfcsecurities.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/hellainfra/hellainfra.html",
+                          "destination":  "/unlisted-shares/hellainfra/hellainfra.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/hellalighting/hellalighting.html",
+                          "destination":  "/unlisted-shares/hellalighting/hellalighting.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/herofincorp/herofincorp.html",
+                          "destination":  "/unlisted-shares/herofincorp/herofincorp.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/hicksthermometers/hicksthermometers.html",
+                          "destination":  "/unlisted-shares/hicksthermometers/hicksthermometers.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/himalayanheli/himalayanheli.html",
+                          "destination":  "/unlisted-shares/himalayanheli/himalayanheli.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/hindonmercantile/hindonmercantile.html",
+                          "destination":  "/unlisted-shares/hindonmercantile/hindonmercantile.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/hindujaleylandfinance/hindujaleylandfinance.html",
+                          "destination":  "/unlisted-shares/hindujaleylandfinance/hindujaleylandfinance.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/hindustanengineering/hindustanengineering.html",
+                          "destination":  "/unlisted-shares/hindustanengineering/hindustanengineering.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/hindustantimes/hindustantimes.html",
+                          "destination":  "/unlisted-shares/hindustantimes/hindustantimes.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/honeywellelectrical/honeywellelectrical.html",
+                          "destination":  "/unlisted-shares/honeywellelectrical/honeywellelectrical.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/hpx/hpx.html",
+                          "destination":  "/unlisted-shares/hpx/hpx.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/hvrsolar/hvrsolar.html",
+                          "destination":  "/unlisted-shares/hvrsolar/hvrsolar.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/iclfincorp/iclfincorp.html",
+                          "destination":  "/unlisted-shares/iclfincorp/iclfincorp.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/igx/igx.html",
+                          "destination":  "/unlisted-shares/igx/igx.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/ikffinance/ikffinance.html",
+                          "destination":  "/unlisted-shares/ikffinance/ikffinance.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/imperativebusinessventures/imperativebusinessventures.html",
+                          "destination":  "/unlisted-shares/imperativebusinessventures/imperativebusinessventures.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/incredcapital/incredcapital.html",
+                          "destination":  "/unlisted-shares/incredcapital/incredcapital.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/indiacarbon/indiacarbon.html",
+                          "destination":  "/unlisted-shares/indiacarbon/indiacarbon.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/indiaexposition/indiaexposition.html",
+                          "destination":  "/unlisted-shares/indiaexposition/indiaexposition.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/indiagold/indiagold.html",
+                          "destination":  "/unlisted-shares/indiagold/indiagold.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/indiancommodityexchange/indiancommodityexchange.html",
+                          "destination":  "/unlisted-shares/indiancommodityexchange/indiancommodityexchange.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/indianpotash/indianpotash.html",
+                          "destination":  "/unlisted-shares/indianpotash/indianpotash.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/indofil/indofil.html",
+                          "destination":  "/unlisted-shares/indofil/indofil.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/indusindgeneral/indusindgeneral.html",
+                          "destination":  "/unlisted-shares/indusindgeneral/indusindgeneral.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/infobayai/infobayai.html",
+                          "destination":  "/unlisted-shares/infobayai/infobayai.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/inkellimited/inkellimited.html",
+                          "destination":  "/unlisted-shares/inkellimited/inkellimited.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/inoxairproducts/inoxairproducts.html",
+                          "destination":  "/unlisted-shares/inoxairproducts/inoxairproducts.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/inoxleasing/inoxleasing.html",
+                          "destination":  "/unlisted-shares/inoxleasing/inoxleasing.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/inoxneo/inoxneo.html",
+                          "destination":  "/unlisted-shares/inoxneo/inoxneo.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/insolare/insolare.html",
+                          "destination":  "/unlisted-shares/insolare/insolare.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/instaworldfoods/instaworldfoods.html",
+                          "destination":  "/unlisted-shares/instaworldfoods/instaworldfoods.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/invadeagro/invadeagro.html",
+                          "destination":  "/unlisted-shares/invadeagro/invadeagro.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/invademills/invademills.html",
+                          "destination":  "/unlisted-shares/invademills/invademills.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/jaimata/jaimata.html",
+                          "destination":  "/unlisted-shares/jaimata/jaimata.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/jainambroking/jainambroking.html",
+                          "destination":  "/unlisted-shares/jainambroking/jainambroking.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/jardinehenderson/jardinehenderson.html",
+                          "destination":  "/unlisted-shares/jardinehenderson/jardinehenderson.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/jkinvestotrade/jkinvestotrade.html",
+                          "destination":  "/unlisted-shares/jkinvestotrade/jkinvestotrade.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/johnoakeymohan/johnoakeymohan.html",
+                          "destination":  "/unlisted-shares/johnoakeymohan/johnoakeymohan.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/jsrdynamics/jsrdynamics.html",
+                          "destination":  "/unlisted-shares/jsrdynamics/jsrdynamics.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/jupiterintl/jupiterintl.html",
+                          "destination":  "/unlisted-shares/jupiterintl/jupiterintl.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/kannurairport/kannurairport.html",
+                          "destination":  "/unlisted-shares/kannurairport/kannurairport.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/kineco/kineco.html",
+                          "destination":  "/unlisted-shares/kineco/kineco.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/krasnydefence/krasnydefence.html",
+                          "destination":  "/unlisted-shares/krasnydefence/krasnydefence.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/kusumindustrialgases/kusumindustrialgases.html",
+                          "destination":  "/unlisted-shares/kusumindustrialgases/kusumindustrialgases.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/lavaintl/lavaintl.html",
+                          "destination":  "/unlisted-shares/lavaintl/lavaintl.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/machintsolutions/machintsolutions.html",
+                          "destination":  "/unlisted-shares/machintsolutions/machintsolutions.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/madhuriron/madhuriron.html",
+                          "destination":  "/unlisted-shares/madhuriron/madhuriron.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/maharajashreeumaidmills/maharajashreeumaidmills.html",
+                          "destination":  "/unlisted-shares/maharajashreeumaidmills/maharajashreeumaidmills.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/manipalhousing/manipalhousing.html",
+                          "destination":  "/unlisted-shares/manipalhousing/manipalhousing.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/martinharris/martinharris.html",
+                          "destination":  "/unlisted-shares/martinharris/martinharris.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/matrixgas/matrixgas.html",
+                          "destination":  "/unlisted-shares/matrixgas/matrixgas.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/mavericksimulation/mavericksimulation.html",
+                          "destination":  "/unlisted-shares/mavericksimulation/mavericksimulation.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/mayasheelretailindia/mayasheelretailindia.html",
+                          "destination":  "/unlisted-shares/mayasheelretailindia/mayasheelretailindia.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/merindlimited/merindlimited.html",
+                          "destination":  "/unlisted-shares/merindlimited/merindlimited.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/merino/merino.html",
+                          "destination":  "/unlisted-shares/merino/merino.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/midlandmicro/midlandmicro.html",
+                          "destination":  "/unlisted-shares/midlandmicro/midlandmicro.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/milindustries/milindustries.html",
+                          "destination":  "/unlisted-shares/milindustries/milindustries.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/miltoncycle/miltoncycle.html",
+                          "destination":  "/unlisted-shares/miltoncycle/miltoncycle.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/mkcl/mkcl.html",
+                          "destination":  "/unlisted-shares/mkcl/mkcl.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/mohanmeakin/mohanmeakin.html",
+                          "destination":  "/unlisted-shares/mohanmeakin/mohanmeakin.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/mohindrafasteners/mohindrafasteners.html",
+                          "destination":  "/unlisted-shares/mohindrafasteners/mohindrafasteners.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/motilaloswalhf/motilaloswalhf.html",
+                          "destination":  "/unlisted-shares/motilaloswalhf/motilaloswalhf.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/msei/msei.html",
+                          "destination":  "/unlisted-shares/msei/msei.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/mtandtrentals/mtandtrentals.html",
+                          "destination":  "/unlisted-shares/mtandtrentals/mtandtrentals.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/muthootfincorp/muthootfincorp.html",
+                          "destination":  "/unlisted-shares/muthootfincorp/muthootfincorp.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/nayaraenergy/nayaraenergy.html",
+                          "destination":  "/unlisted-shares/nayaraenergy/nayaraenergy.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/ncdex/ncdex.html",
+                          "destination":  "/unlisted-shares/ncdex/ncdex.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/nclbuildtek/nclbuildtek.html",
+                          "destination":  "/unlisted-shares/nclbuildtek/nclbuildtek.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/nclholdings/nclholdings.html",
+                          "destination":  "/unlisted-shares/nclholdings/nclholdings.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/nerl/nerl.html",
+                          "destination":  "/unlisted-shares/nerl/nerl.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/nidecindiaprecisiontools/nidecindiaprecisiontools.html",
+                          "destination":  "/unlisted-shares/nidecindiaprecisiontools/nidecindiaprecisiontools.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/ofbusiness/ofbusiness.html",
+                          "destination":  "/unlisted-shares/ofbusiness/ofbusiness.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/onixrenewable/onixrenewable.html",
+                          "destination":  "/unlisted-shares/onixrenewable/onixrenewable.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/orbisfinancial/orbisfinancial.html",
+                          "destination":  "/unlisted-shares/orbisfinancial/orbisfinancial.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/parryagroindustries/parryagroindustries.html",
+                          "destination":  "/unlisted-shares/parryagroindustries/parryagroindustries.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/paymateindia/paymateindia.html",
+                          "destination":  "/unlisted-shares/paymateindia/paymateindia.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/pharmed/pharmed.html",
+                          "destination":  "/unlisted-shares/pharmed/pharmed.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/philipsindia/philipsindia.html",
+                          "destination":  "/unlisted-shares/philipsindia/philipsindia.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/plindia/plindia.html",
+                          "destination":  "/unlisted-shares/plindia/plindia.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/pnbfinanceandindustries/pnbfinanceandindustries.html",
+                          "destination":  "/unlisted-shares/pnbfinanceandindustries/pnbfinanceandindustries.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/polymatech/polymatech.html",
+                          "destination":  "/unlisted-shares/polymatech/polymatech.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/ppfas/ppfas.html",
+                          "destination":  "/unlisted-shares/ppfas/ppfas.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/premiercryogenics/premiercryogenics.html",
+                          "destination":  "/unlisted-shares/premiercryogenics/premiercryogenics.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/prismaglobal/prismaglobal.html",
+                          "destination":  "/unlisted-shares/prismaglobal/prismaglobal.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/proyuga/proyuga.html",
+                          "destination":  "/unlisted-shares/proyuga/proyuga.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/pxil/pxil.html",
+                          "destination":  "/unlisted-shares/pxil/pxil.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/qualityenviroengineers/qualityenviroengineers.html",
+                          "destination":  "/unlisted-shares/qualityenviroengineers/qualityenviroengineers.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/ramarajumills/ramarajumills.html",
+                          "destination":  "/unlisted-shares/ramarajumills/ramarajumills.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/rapido/rapido.html",
+                          "destination":  "/unlisted-shares/rapido/rapido.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/recyclekaro/recyclekaro.html",
+                          "destination":  "/unlisted-shares/recyclekaro/recyclekaro.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/renfraenergy/renfraenergy.html",
+                          "destination":  "/unlisted-shares/renfraenergy/renfraenergy.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/ringplusaqua/ringplusaqua.html",
+                          "destination":  "/unlisted-shares/ringplusaqua/ringplusaqua.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/ritewater/ritewater.html",
+                          "destination":  "/unlisted-shares/ritewater/ritewater.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/rkbglobal/rkbglobal.html",
+                          "destination":  "/unlisted-shares/rkbglobal/rkbglobal.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/roopultrasonix/roopultrasonix.html",
+                          "destination":  "/unlisted-shares/roopultrasonix/roopultrasonix.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/rootsmulticlean/rootsmulticlean.html",
+                          "destination":  "/unlisted-shares/rootsmulticlean/rootsmulticlean.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/royalcare/royalcare.html",
+                          "destination":  "/unlisted-shares/royalcare/royalcare.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/rrpelectronics/rrpelectronics.html",
+                          "destination":  "/unlisted-shares/rrpelectronics/rrpelectronics.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/rrps4e/rrps4e.html",
+                          "destination":  "/unlisted-shares/rrps4e/rrps4e.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/rydaksyndicate/rydaksyndicate.html",
+                          "destination":  "/unlisted-shares/rydaksyndicate/rydaksyndicate.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/s3vvascular/s3vvascular.html",
+                          "destination":  "/unlisted-shares/s3vvascular/s3vvascular.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/sabmillerindia/sabmillerindia.html",
+                          "destination":  "/unlisted-shares/sabmillerindia/sabmillerindia.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/saneng/saneng.html",
+                          "destination":  "/unlisted-shares/saneng/saneng.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/schneiderelectric/schneiderelectric.html",
+                          "destination":  "/unlisted-shares/schneiderelectric/schneiderelectric.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/sealordcontainers/sealordcontainers.html",
+                          "destination":  "/unlisted-shares/sealordcontainers/sealordcontainers.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/shaktiinfra/shaktiinfra.html",
+                          "destination":  "/unlisted-shares/shaktiinfra/shaktiinfra.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/shayapolymers/shayapolymers.html",
+                          "destination":  "/unlisted-shares/shayapolymers/shayapolymers.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/shrenishares/shrenishares.html",
+                          "destination":  "/unlisted-shares/shrenishares/shrenishares.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/sicomlimited/sicomlimited.html",
+                          "destination":  "/unlisted-shares/sicomlimited/sicomlimited.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/signify/signify.html",
+                          "destination":  "/unlisted-shares/signify/signify.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/skfinance/skfinance.html",
+                          "destination":  "/unlisted-shares/skfinance/skfinance.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/smilemicrofinance/smilemicrofinance.html",
+                          "destination":  "/unlisted-shares/smilemicrofinance/smilemicrofinance.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/solar91cleantech/solar91cleantech.html",
+                          "destination":  "/unlisted-shares/solar91cleantech/solar91cleantech.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/soleos/soleos.html",
+                          "destination":  "/unlisted-shares/soleos/soleos.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/sprayengineeringdevices/sprayengineeringdevices.html",
+                          "destination":  "/unlisted-shares/sprayengineeringdevices/sprayengineeringdevices.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/srivishnushankar/srivishnushankar.html",
+                          "destination":  "/unlisted-shares/srivishnushankar/srivishnushankar.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/sterlitegrid5/sterlitegrid5.html",
+                          "destination":  "/unlisted-shares/sterlitegrid5/sterlitegrid5.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/sterlitepower/sterlitepower.html",
+                          "destination":  "/unlisted-shares/sterlitepower/sterlitepower.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/sundayproptech/sundayproptech.html",
+                          "destination":  "/unlisted-shares/sundayproptech/sundayproptech.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/sundropsenergia/sundropsenergia.html",
+                          "destination":  "/unlisted-shares/sundropsenergia/sundropsenergia.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/tapariatools/tapariatools.html",
+                          "destination":  "/unlisted-shares/tapariatools/tapariatools.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/tickerlimited/tickerlimited.html",
+                          "destination":  "/unlisted-shares/tickerlimited/tickerlimited.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/trlkrosaki/trlkrosaki.html",
+                          "destination":  "/unlisted-shares/trlkrosaki/trlkrosaki.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/tstanes/tstanes.html",
+                          "destination":  "/unlisted-shares/tstanes/tstanes.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/utkarshcore/utkarshcore.html",
+                          "destination":  "/unlisted-shares/utkarshcore/utkarshcore.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/vanazengineers/vanazengineers.html",
+                          "destination":  "/unlisted-shares/vanazengineers/vanazengineers.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/veedaclinical/veedaclinical.html",
+                          "destination":  "/unlisted-shares/veedaclinical/veedaclinical.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/veremaxtechnologies/veremaxtechnologies.html",
+                          "destination":  "/unlisted-shares/veremaxtechnologies/veremaxtechnologies.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/versuni/versuni.html",
+                          "destination":  "/unlisted-shares/versuni/versuni.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/vivritinext/vivritinext.html",
+                          "destination":  "/unlisted-shares/vivritinext/vivritinext.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/yogijidigi/yogijidigi.html",
+                          "destination":  "/unlisted-shares/yogijidigi/yogijidigi.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/yottadataservices/yottadataservices.html",
+                          "destination":  "/unlisted-shares/yottadataservices/yottadataservices.html",
+                          "statusCode":  301
+                      },
+                      {
+                          "source":  "/scripts/zepto/zepto.html",
+                          "destination":  "/unlisted-shares/zepto/zepto.html",
+                          "statusCode":  301
+                      }
+                  ],
+    "rewrites":  [
+                     {
+                         "source":  "/",
+                         "has":  [
+                                     {
+                                         "type":  "header",
+                                         "key":  "accept",
+                                         "value":  ".*text/markdown.*"
+                                     }
+                                 ],
+                         "destination":  "/index.md"
+                     }
+                 ],
+    "headers":  [
+                    {
+                        "source":  "/",
+                        "headers":  [
+                                        {
+                                            "key":  "Link",
+                                            "value":  "\u003chttps://www.meeraassociates.com/llms.txt\u003e; rel=\"alternate\"; type=\"text/plain\", \u003chttps://www.meeraassociates.com/index.md\u003e; rel=\"alternate\"; type=\"text/markdown\", \u003chttps://www.meeraassociates.com/.well-known/mcp/server-card.json\u003e; rel=\"service-desc\"; type=\"application/json\""
+                                        },
+                                        {
+                                            "key":  "Vary",
+                                            "value":  "Accept"
+                                        }
+                                    ]
+                    },
+                    {
+                        "source":  "/index.md",
+                        "headers":  [
+                                        {
+                                            "key":  "Content-Type",
+                                            "value":  "text/markdown; charset=utf-8"
+                                        }
+                                    ]
+                    },
+                    {
+                        "source":  "/.well-known/mcp/server-card.json",
+                        "headers":  [
+                                        {
+                                            "key":  "Content-Type",
+                                            "value":  "application/json; charset=utf-8"
+                                        },
+                                        {
+                                            "key":  "Access-Control-Allow-Origin",
+                                            "value":  "*"
+                                        }
+                                    ]
+                    },
+                    {
+                        "source":  "/(.*\\.(css|js|png|jpg|jpeg|webp|svg|ico))",
+                        "headers":  [
+                                        {
+                                            "key":  "Cache-Control",
+                                            "value":  "public, max-age=604800, stale-while-revalidate=86400"
+                                        }
+                                    ]
+                    }
+                ]
 }

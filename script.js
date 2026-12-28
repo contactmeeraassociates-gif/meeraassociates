@@ -511,7 +511,11 @@ document.addEventListener('DOMContentLoaded', () => {
                 payload,
                 submitBtn,
                 null,
-                () => {
+                (ok) => {
+                    if (!ok) {
+                        alert('Unable to send enquiry right now. Please try again or contact us on WhatsApp (+91 89833 88881).');
+                        return;
+                    }
                     const successAlert = document.getElementById('modal-success-alert');
                     if (successAlert) {
                         successAlert.style.display = 'block';
@@ -556,7 +560,11 @@ document.addEventListener('DOMContentLoaded', () => {
                 payload,
                 submitBtn,
                 null,
-                () => {
+                (ok) => {
+                    if (!ok) {
+                        alert('Unable to submit your request right now. Please try again or contact us on WhatsApp (+91 89833 88881).');
+                        return;
+                    }
                     const alertEl = document.getElementById('inquiry-success-alert');
                     if (alertEl) {
                         alertEl.style.display = 'block';
@@ -596,7 +604,11 @@ document.addEventListener('DOMContentLoaded', () => {
                 payload,
                 submitBtn,
                 null,
-                () => {
+                (ok) => {
+                    if (!ok) {
+                        alert('Unable to send your message right now. Please try again or contact us on WhatsApp (+91 89833 88881).');
+                        return;
+                    }
                     const alertEl = document.getElementById('contact-success-alert');
                     if (alertEl) {
                         alertEl.style.display = 'block';
