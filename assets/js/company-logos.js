@@ -2317,7 +2317,7 @@
 
     function detectBasePath(explicitBase) {
         if (typeof explicitBase === 'string') return explicitBase;
-        if (typeof window !== 'undefined' && window.location && /\/scripts\/[^/]+\//.test(window.location.pathname)) {
+        if (typeof window !== 'undefined' && window.location && /\/(?:scripts|unlisted-shares)\/[^/]+\//.test(window.location.pathname)) {
             return '../../';
         }
         return '';

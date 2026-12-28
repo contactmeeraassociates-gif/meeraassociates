@@ -1535,8 +1535,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
         // Render Cards
         gridContainer.innerHTML = filtered.map(comp => {
-            const seoUrl = getSeoCompanyUrl(comp.name);
-            const profileUrl = seoUrl || companyScriptPages[comp.id] || isinToScriptPage[(comp.isin || '').trim().toUpperCase()] || '';
+            const profileUrl = companyScriptPages[comp.id] || isinToScriptPage[(comp.isin || '').trim().toUpperCase()] || '';
             const titleHtml = profileUrl ? `<a href="${profileUrl}" style="color: inherit; text-decoration: none;">${comp.name}</a>` : comp.name;
             return `
             <div class="company-card" data-id="${comp.id}">
@@ -1550,7 +1549,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     </div>
                 </div>
                 <div class="card-actions">
-                    <a href="${seoUrl}" class="btn-card-details" style="display: inline-flex; align-items: center; justify-content: center; text-decoration: none;" data-id="${comp.id}">VIEW DETAILS</a>
+                    <a href="${profileUrl || '#'}" class="btn-card-details" style="display: inline-flex; align-items: center; justify-content: center; text-decoration: none;" data-id="${comp.id}">VIEW DETAILS</a>
                 </div>
             </div>
         `;
